@@ -1,0 +1,198 @@
+{"id": "kk-00-0", "pred": [{"start": 0, "end": 16, "label": "PER", "score": 0.9934043884277344, "text": "Нұрлан Ахметовқа"}]}
+{"id": "kk-00-1", "pred": [{"start": 0, "end": 17, "label": "PER", "score": 0.9869347214698792, "text": "Мадина Қасымоваға"}]}
+{"id": "kk-00-2", "pred": [{"start": 0, "end": 17, "label": "PER", "score": 0.9927330017089844, "text": "Асқар Жұмабековқа"}]}
+{"id": "kk-00-3", "pred": [{"start": 0, "end": 15, "label": "PER", "score": 0.9727935194969177, "text": "Мұрат Сейітовқа"}]}
+{"id": "kk-00-4", "pred": [{"start": 0, "end": 15, "label": "PER", "score": 0.9771966934204102, "text": "Бекзат Омаровқа"}]}
+{"id": "kk-01-0", "pred": [{"start": 35, "end": 51, "label": "PER", "score": 0.9765557646751404, "text": "Айгерім Серікова"}, {"start": 52, "end": 60, "label": "LOC", "score": 0.9613242745399475, "text": "Алматыда"}]}
+{"id": "kk-01-1", "pred": [{"start": 35, "end": 50, "label": "PER", "score": 0.9971646666526794, "text": "Асқар Жұмабеков"}, {"start": 51, "end": 59, "label": "LOC", "score": 0.6838908791542053, "text": "Астанада"}]}
+{"id": "kk-01-2", "pred": [{"start": 35, "end": 48, "label": "PER", "score": 0.9931983947753906, "text": "Бекзат Омаров"}, {"start": 49, "end": 57, "label": "LOC", "score": 0.6720487475395203, "text": "Астанада"}]}
+{"id": "kk-01-3", "pred": [{"start": 35, "end": 50, "label": "PER", "score": 0.9950386881828308, "text": "Мадина Қасымова"}, {"start": 51, "end": 62, "label": "LOC", "score": 0.9727257490158081, "text": "Қарағандыда"}]}
+{"id": "kk-01-4", "pred": [{"start": 35, "end": 51, "label": "PER", "score": 0.9801852703094482, "text": "Айгерім Серікова"}, {"start": 52, "end": 60, "label": "LOC", "score": 0.7089763879776001, "text": "Астанада"}]}
+{"id": "kk-02-0", "pred": []}
+{"id": "kk-02-1", "pred": []}
+{"id": "kk-02-2", "pred": [{"start": 0, "end": 8, "label": "LOC", "score": 0.4626576006412506, "text": "Мұраттың"}]}
+{"id": "kk-02-3", "pred": [{"start": 0, "end": 9, "label": "PER", "score": 0.674950122833252, "text": "Бекзаттың"}]}
+{"id": "kk-02-4", "pred": []}
+{"id": "kk-03-0", "pred": [{"start": 1, "end": 16, "label": "ORG", "score": 0.8024780750274658, "text": "Сарыарқа Энерго"}, {"start": 32, "end": 48, "label": "PER", "score": 0.9982666969299316, "text": "Айгерім Серікова"}]}
+{"id": "kk-03-1", "pred": [{"start": 1, "end": 14, "label": "ORG", "score": 0.5436903238296509, "text": "Дала Логистик"}, {"start": 30, "end": 46, "label": "PER", "score": 0.9973649978637695, "text": "Айгерім Серікова"}]}
+{"id": "kk-03-2", "pred": [{"start": 1, "end": 10, "label": "ORG", "score": 0.7854111194610596, "text": "Алтын Дән"}, {"start": 26, "end": 39, "label": "PER", "score": 0.9989745020866394, "text": "Әсем Төлеуова"}]}
+{"id": "kk-03-3", "pred": [{"start": 1, "end": 10, "label": "ORG", "score": 0.8045476675033569, "text": "Алтын Дән"}, {"start": 26, "end": 39, "label": "PER", "score": 0.9989508390426636, "text": "Мұрат Сейітов"}]}
+{"id": "kk-03-4", "pred": [{"start": 1, "end": 14, "label": "ORG", "score": 0.7353602647781372, "text": "Көктем Сервис"}, {"start": 30, "end": 44, "label": "PER", "score": 0.9993376731872559, "text": "Ерлан Тоқтаров"}]}
+{"id": "kk-04-0", "pred": [{"start": 0, "end": 15, "label": "PER", "score": 0.9852932095527649, "text": "Бекзат Омаровты"}]}
+{"id": "kk-04-1", "pred": [{"start": 0, "end": 17, "label": "PER", "score": 0.992363452911377, "text": "Гүлнар Сапарованы"}]}
+{"id": "kk-04-2", "pred": [{"start": 0, "end": 15, "label": "PER", "score": 0.9870826005935669, "text": "Әсем Төлеуованы"}]}
+{"id": "kk-04-3", "pred": [{"start": 0, "end": 15, "label": "PER", "score": 0.9893750548362732, "text": "Мұрат Сейітовты"}]}
+{"id": "kk-04-4", "pred": [{"start": 0, "end": 16, "label": "PER", "score": 0.9703595042228699, "text": "Нұрлан Ахметовты"}]}
+{"id": "kk-05-0", "pred": [{"start": 8, "end": 23, "label": "PER", "score": 0.9991816282272339, "text": "Дәурен Сұлтанов"}]}
+{"id": "kk-05-1", "pred": [{"start": 8, "end": 23, "label": "PER", "score": 0.9991968274116516, "text": "Асқар Жұмабеков"}]}
+{"id": "kk-05-2", "pred": [{"start": 8, "end": 22, "label": "PER", "score": 0.9991869926452637, "text": "Ерлан Тоқтаров"}]}
+{"id": "kk-05-3", "pred": [{"start": 8, "end": 20, "label": "PER", "score": 0.9992153644561768, "text": "Жанар Бекова"}]}
+{"id": "kk-05-4", "pred": [{"start": 8, "end": 23, "label": "PER", "score": 0.9986850023269653, "text": "Мадина Қасымова"}]}
+{"id": "kk-06-0", "pred": [{"start": 0, "end": 9, "label": "LOC", "score": 0.9243719577789307, "text": "Шымкентке"}, {"start": 28, "end": 45, "label": "PER", "score": 0.9974112510681152, "text": "Мадина Қасымоваға"}]}
+{"id": "kk-06-1", "pred": [{"start": 0, "end": 10, "label": "LOC", "score": 0.9300277233123779, "text": "Павлодарға"}, {"start": 29, "end": 46, "label": "PER", "score": 0.996231734752655, "text": "Гүлнар Сапароваға"}]}
+{"id": "kk-06-2", "pred": [{"start": 0, "end": 10, "label": "LOC", "score": 0.8310421705245972, "text": "Павлодарға"}, {"start": 29, "end": 44, "label": "PER", "score": 0.9985693693161011, "text": "Бекзат Омаровқа"}]}
+{"id": "kk-06-3", "pred": [{"start": 0, "end": 10, "label": "LOC", "score": 0.8310421705245972, "text": "Павлодарға"}, {"start": 29, "end": 44, "label": "PER", "score": 0.9985693693161011, "text": "Бекзат Омаровқа"}]}
+{"id": "kk-06-4", "pred": [{"start": 0, "end": 10, "label": "LOC", "score": 0.872054934501648, "text": "Павлодарға"}, {"start": 29, "end": 46, "label": "PER", "score": 0.9980645775794983, "text": "Асқар Жұмабековқа"}]}
+{"id": "kk-07-0", "pred": [{"start": 7, "end": 19, "label": "PER", "score": 0.9988689422607422, "text": "Жанар Бекова"}]}
+{"id": "kk-07-1", "pred": [{"start": 7, "end": 22, "label": "PER", "score": 0.9943534731864929, "text": "Гүлнар Сапарова"}]}
+{"id": "kk-07-2", "pred": [{"start": 7, "end": 20, "label": "PER", "score": 0.9977837204933167, "text": "Мұрат Сейітов"}]}
+{"id": "kk-07-3", "pred": [{"start": 7, "end": 23, "label": "PER", "score": 0.9754277467727661, "text": "Айгерім Серікова"}]}
+{"id": "kk-07-4", "pred": [{"start": 7, "end": 21, "label": "PER", "score": 0.9970495700836182, "text": "Нұрлан Ахметов"}]}
+{"id": "kk-08-0", "pred": [{"start": 41, "end": 54, "label": "ORG", "score": 0.8540065288543701, "text": "Көктем Сервис"}]}
+{"id": "kk-08-1", "pred": [{"start": 42, "end": 55, "label": "ORG", "score": 0.8438398838043213, "text": "Дала Логистик"}]}
+{"id": "kk-08-2", "pred": [{"start": 41, "end": 50, "label": "ORG", "score": 0.6397585868835449, "text": "Алтын Дән"}]}
+{"id": "kk-08-3", "pred": [{"start": 41, "end": 54, "label": "ORG", "score": 0.8555657863616943, "text": "Көктем Сервис"}]}
+{"id": "kk-08-4", "pred": [{"start": 43, "end": 56, "label": "ORG", "score": 0.8260511159896851, "text": "Көктем Сервис"}]}
+{"id": "kk-09-0", "pred": [{"start": 8, "end": 23, "label": "PER", "score": 0.9786187410354614, "text": "Дәурен Сұлтанов"}]}
+{"id": "kk-09-1", "pred": [{"start": 8, "end": 23, "label": "PER", "score": 0.9827001094818115, "text": "Асқар Жұмабеков"}]}
+{"id": "kk-09-2", "pred": [{"start": 8, "end": 23, "label": "PER", "score": 0.8978177309036255, "text": "Гүлнар Сапарова"}]}
+{"id": "kk-09-3", "pred": [{"start": 8, "end": 21, "label": "PER", "score": 0.9516777992248535, "text": "Әсем Төлеуова"}]}
+{"id": "kk-09-4", "pred": [{"start": 8, "end": 23, "label": "PER", "score": 0.9935232996940613, "text": "Сәуле Нұрланова"}]}
+{"id": "kk-10-0", "pred": [{"start": 0, "end": 18, "label": "PER", "score": 0.9915250539779663, "text": "Асқар Жұмабековтың"}]}
+{"id": "kk-10-1", "pred": [{"start": 8, "end": 19, "label": "PER", "score": 0.6473723649978638, "text": "Серікованың"}]}
+{"id": "kk-10-2", "pred": [{"start": 0, "end": 17, "label": "PER", "score": 0.94754958152771, "text": "Нұрлан Ахметовтың"}]}
+{"id": "kk-10-3", "pred": [{"start": 0, "end": 16, "label": "PER", "score": 0.9910895228385925, "text": "Мұрат Сейітовтың"}]}
+{"id": "kk-10-4", "pred": [{"start": 0, "end": 16, "label": "PER", "score": 0.9910895228385925, "text": "Мұрат Сейітовтың"}]}
+{"id": "kk-11-0", "pred": [{"start": 6, "end": 17, "label": "LOC", "score": 0.9426016807556152, "text": "Қарағандыда"}, {"start": 18, "end": 23, "label": "PER", "score": 0.8668281435966492, "text": "Жанар"}, {"start": 29, "end": 43, "label": "PER", "score": 0.9970667362213135, "text": "Ерлан Тоқтаров"}]}
+{"id": "kk-11-1", "pred": [{"start": 6, "end": 17, "label": "LOC", "score": 0.9715966582298279, "text": "Қарағандыда"}, {"start": 18, "end": 23, "label": "PER", "score": 0.9548755288124084, "text": "Жанар"}, {"start": 29, "end": 42, "label": "PER", "score": 0.9915604591369629, "text": "Әсем Төлеуова"}]}
+{"id": "kk-11-2", "pred": [{"start": 6, "end": 15, "label": "LOC", "score": 0.9867859482765198, "text": "Шымкентте"}, {"start": 16, "end": 21, "label": "PER", "score": 0.8279731273651123, "text": "Сәуле"}, {"start": 27, "end": 40, "label": "PER", "score": 0.9910579919815063, "text": "Мұрат Сейітов"}]}
+{"id": "kk-11-3", "pred": [{"start": 6, "end": 16, "label": "LOC", "score": 0.9332045912742615, "text": "Павлодарда"}, {"start": 17, "end": 22, "label": "PER", "score": 0.9573599696159363, "text": "Асқар"}, {"start": 28, "end": 43, "label": "PER", "score": 0.9934162497520447, "text": "Гүлнар Сапарова"}]}
+{"id": "kk-11-4", "pred": [{"start": 6, "end": 15, "label": "LOC", "score": 0.9751562476158142, "text": "Шымкентте"}, {"start": 16, "end": 21, "label": "PER", "score": 0.9726845026016235, "text": "Асқар"}, {"start": 27, "end": 39, "label": "PER", "score": 0.9970518350601196, "text": "Жанар Бекова"}]}
+{"id": "kk-12-0", "pred": [{"start": 0, "end": 6, "label": "PER", "score": 0.7231066226959229, "text": "Есепті"}]}
+{"id": "kk-12-1", "pred": [{"start": 0, "end": 6, "label": "PER", "score": 0.7231066226959229, "text": "Есепті"}]}
+{"id": "kk-12-2", "pred": [{"start": 0, "end": 6, "label": "PER", "score": 0.7231066226959229, "text": "Есепті"}]}
+{"id": "kk-13-0", "pred": []}
+{"id": "kk-13-1", "pred": []}
+{"id": "kk-13-2", "pred": []}
+{"id": "ru-00-0", "pred": [{"start": 26, "end": 40, "label": "PER", "score": 0.9995476007461548, "text": "Сергею Волкову"}]}
+{"id": "ru-00-1", "pred": [{"start": 26, "end": 40, "label": "PER", "score": 0.999404788017273, "text": "Ольге Ивановой"}]}
+{"id": "ru-00-2", "pred": [{"start": 26, "end": 39, "label": "PER", "score": 0.9990030527114868, "text": "Ивану Петрову"}]}
+{"id": "ru-00-3", "pred": [{"start": 26, "end": 42, "label": "PER", "score": 0.9984992146492004, "text": "Мадине Касымовой"}]}
+{"id": "ru-00-4", "pred": [{"start": 26, "end": 42, "label": "PER", "score": 0.9984992146492004, "text": "Мадине Касымовой"}]}
+{"id": "ru-01-0", "pred": [{"start": 15, "end": 29, "label": "PER", "score": 0.9990348815917969, "text": "Данияр Касымов"}, {"start": 46, "end": 61, "label": "ORG", "score": 0.6169796586036682, "text": "Сарыарка Энерго"}, {"start": 65, "end": 71, "label": "LOC", "score": 0.9603157639503479, "text": "Актобе"}]}
+{"id": "ru-01-1", "pred": [{"start": 15, "end": 31, "label": "PER", "score": 0.9996054172515869, "text": "Дмитрий Кузнецов"}, {"start": 48, "end": 59, "label": "ORG", "score": 0.6365361213684082, "text": "Алтын Зерно"}, {"start": 63, "end": 72, "label": "LOC", "score": 0.9988269209861755, "text": "Павлодаре"}]}
+{"id": "ru-01-2", "pred": [{"start": 15, "end": 31, "label": "PER", "score": 0.9996988773345947, "text": "Наталья Морозова"}, {"start": 48, "end": 64, "label": "ORG", "score": 0.5852426290512085, "text": "Сарыарка Энерго»"}, {"start": 67, "end": 73, "label": "LOC", "score": 0.9993457198143005, "text": "Астане"}]}
+{"id": "ru-01-3", "pred": [{"start": 15, "end": 27, "label": "PER", "score": 0.9989713430404663, "text": "Тимур Омаров"}, {"start": 44, "end": 60, "label": "ORG", "score": 0.631012499332428, "text": "Сарыарка Энерго»"}, {"start": 63, "end": 69, "label": "LOC", "score": 0.9900842905044556, "text": "Актобе"}]}
+{"id": "ru-01-4", "pred": [{"start": 15, "end": 31, "label": "PER", "score": 0.9997410774230957, "text": "Наталья Морозова"}, {"start": 48, "end": 61, "label": "ORG", "score": 0.5087708830833435, "text": "Дала Логистик"}, {"start": 65, "end": 71, "label": "LOC", "score": 0.6315355896949768, "text": "Актобе"}]}
+{"id": "ru-02-0", "pred": [{"start": 35, "end": 49, "label": "PER", "score": 0.9988516569137573, "text": "Тимура Омарова"}]}
+{"id": "ru-02-1", "pred": [{"start": 35, "end": 49, "label": "PER", "score": 0.9992314577102661, "text": "Ольги Ивановой"}]}
+{"id": "ru-02-2", "pred": [{"start": 35, "end": 48, "label": "PER", "score": 0.999509334564209, "text": "Ивана Петрова"}]}
+{"id": "ru-02-3", "pred": [{"start": 35, "end": 52, "label": "PER", "score": 0.9985833168029785, "text": "Дмитрия Кузнецова"}]}
+{"id": "ru-02-4", "pred": [{"start": 35, "end": 49, "label": "PER", "score": 0.9988516569137573, "text": "Тимура Омарова"}]}
+{"id": "ru-03-0", "pred": [{"start": 27, "end": 45, "label": "PER", "score": 0.9985843896865845, "text": "Данияром Касымовым"}]}
+{"id": "ru-03-1", "pred": [{"start": 27, "end": 45, "label": "PER", "score": 0.9964883923530579, "text": "Нурланом Ахметовым"}]}
+{"id": "ru-03-2", "pred": [{"start": 27, "end": 42, "label": "PER", "score": 0.9995324611663818, "text": "Иваном Петровым"}]}
+{"id": "ru-03-3", "pred": [{"start": 27, "end": 45, "label": "PER", "score": 0.9964883923530579, "text": "Нурланом Ахметовым"}]}
+{"id": "ru-03-4", "pred": [{"start": 27, "end": 44, "label": "PER", "score": 0.9982908964157104, "text": "Айгерим Сериковой"}]}
+{"id": "ru-04-0", "pred": [{"start": 7, "end": 23, "label": "PER", "score": 0.9994708895683289, "text": "Дмитрий Кузнецов"}, {"start": 27, "end": 33, "label": "LOC", "score": 0.9925504922866821, "text": "Алматы"}]}
+{"id": "ru-04-1", "pred": [{"start": 7, "end": 22, "label": "PER", "score": 0.9964132905006409, "text": "Мадина Касымова"}, {"start": 26, "end": 35, "label": "LOC", "score": 0.9951071739196777, "text": "Караганды"}]}
+{"id": "ru-04-2", "pred": [{"start": 7, "end": 23, "label": "PER", "score": 0.999550998210907, "text": "Дмитрий Кузнецов"}, {"start": 27, "end": 33, "label": "ORG", "score": 0.5212857723236084, "text": "Актобе"}]}
+{"id": "ru-04-3", "pred": [{"start": 7, "end": 20, "label": "PER", "score": 0.9995880722999573, "text": "Сергей Волков"}, {"start": 24, "end": 30, "label": "LOC", "score": 0.9690723419189453, "text": "Астаны"}]}
+{"id": "ru-04-4", "pred": [{"start": 7, "end": 20, "label": "PER", "score": 0.9976984858512878, "text": "Жанна Омарова"}, {"start": 24, "end": 33, "label": "LOC", "score": 0.9920518398284912, "text": "Караганды"}]}
+{"id": "ru-05-0", "pred": [{"start": 24, "end": 40, "label": "PER", "score": 0.9993779063224792, "text": "Наталья Морозова"}]}
+{"id": "ru-05-1", "pred": [{"start": 24, "end": 37, "label": "PER", "score": 0.9995075464248657, "text": "Сергей Волков"}]}
+{"id": "ru-05-2", "pred": [{"start": 24, "end": 38, "label": "PER", "score": 0.998028039932251, "text": "Данияр Касымов"}]}
+{"id": "ru-05-3", "pred": [{"start": 24, "end": 40, "label": "PER", "score": 0.9993779063224792, "text": "Наталья Морозова"}]}
+{"id": "ru-05-4", "pred": [{"start": 24, "end": 40, "label": "PER", "score": 0.9871324300765991, "text": "Айгерим Серикова"}]}
+{"id": "ru-06-0", "pred": [{"start": 8, "end": 23, "label": "PER", "score": 0.9989426732063293, "text": "Елене Смирновой"}, {"start": 44, "end": 59, "label": "ORG", "score": 0.48109138011932373, "text": "Сарыарка Энерго"}]}
+{"id": "ru-06-1", "pred": [{"start": 8, "end": 25, "label": "PER", "score": 0.9991304874420166, "text": "Наталье Морозовой"}, {"start": 55, "end": 61, "label": "ORG", "score": 0.4184249937534332, "text": "Энерго"}]}
+{"id": "ru-06-2", "pred": [{"start": 8, "end": 24, "label": "PER", "score": 0.9985651969909668, "text": "Мадине Касымовой"}, {"start": 45, "end": 56, "label": "ORG", "score": 0.3397709131240845, "text": "Алтын Зерно"}]}
+{"id": "ru-06-3", "pred": [{"start": 8, "end": 23, "label": "PER", "score": 0.9986205101013184, "text": "Елене Смирновой"}, {"start": 44, "end": 55, "label": "ORG", "score": 0.38004058599472046, "text": "Алтын Зерно"}]}
+{"id": "ru-06-4", "pred": [{"start": 8, "end": 22, "label": "PER", "score": 0.9957202672958374, "text": "Ольге Ивановой"}]}
+{"id": "ru-07-0", "pred": [{"start": 0, "end": 16, "label": "PER", "score": 0.9997912049293518, "text": "Дмитрий Кузнецов"}]}
+{"id": "ru-07-1", "pred": [{"start": 0, "end": 14, "label": "PER", "score": 0.9915429353713989, "text": "Нурлан Ахметов"}]}
+{"id": "ru-07-2", "pred": [{"start": 0, "end": 14, "label": "PER", "score": 0.9915429353713989, "text": "Нурлан Ахметов"}]}
+{"id": "ru-07-3", "pred": [{"start": 0, "end": 16, "label": "PER", "score": 0.9997912049293518, "text": "Дмитрий Кузнецов"}]}
+{"id": "ru-07-4", "pred": [{"start": 0, "end": 12, "label": "PER", "score": 0.9993656873703003, "text": "Тимур Омаров"}]}
+{"id": "ru-08-0", "pred": [{"start": 15, "end": 28, "label": "PER", "score": 0.9992944002151489, "text": "Ивана Петрова"}]}
+{"id": "ru-08-1", "pred": [{"start": 15, "end": 32, "label": "PER", "score": 0.9951463937759399, "text": "Айгерим Сериковой"}]}
+{"id": "ru-08-2", "pred": [{"start": 15, "end": 32, "label": "PER", "score": 0.9980654716491699, "text": "Натальи Морозовой"}]}
+{"id": "ru-08-3", "pred": [{"start": 15, "end": 31, "label": "PER", "score": 0.9957633018493652, "text": "Нурлана Ахметова"}]}
+{"id": "ru-08-4", "pred": [{"start": 15, "end": 32, "label": "PER", "score": 0.9951463937759399, "text": "Айгерим Сериковой"}]}
+{"id": "ru-09-0", "pred": [{"start": 2, "end": 8, "label": "LOC", "score": 0.9764678478240967, "text": "Астане"}, {"start": 27, "end": 42, "label": "PER", "score": 0.9995487332344055, "text": "Иваном Петровым"}, {"start": 45, "end": 64, "label": "PER", "score": 0.9991835355758667, "text": "Дмитрием Кузнецовым"}]}
+{"id": "ru-09-1", "pred": [{"start": 2, "end": 11, "label": "LOC", "score": 0.9627108573913574, "text": "Павлодаре"}, {"start": 30, "end": 45, "label": "PER", "score": 0.9991773366928101, "text": "Жанной Омаровой"}, {"start": 48, "end": 63, "label": "PER", "score": 0.9993248581886292, "text": "Иваном Петровым"}]}
+{"id": "ru-09-2", "pred": [{"start": 2, "end": 8, "label": "LOC", "score": 0.9851211309432983, "text": "Астане"}, {"start": 27, "end": 46, "label": "PER", "score": 0.9994623064994812, "text": "Дмитрием Кузнецовым"}, {"start": 49, "end": 64, "label": "PER", "score": 0.9994956254959106, "text": "Иваном Петровым"}]}
+{"id": "ru-09-3", "pred": [{"start": 2, "end": 10, "label": "LOC", "score": 0.9952704310417175, "text": "Шымкенте"}, {"start": 29, "end": 48, "label": "PER", "score": 0.9990827441215515, "text": "Дмитрием Кузнецовым"}, {"start": 51, "end": 69, "label": "PER", "score": 0.999055802822113, "text": "Натальей Морозовой"}]}
+{"id": "ru-09-4", "pred": [{"start": 2, "end": 8, "label": "LOC", "score": 0.9871610403060913, "text": "Астане"}, {"start": 27, "end": 45, "label": "PER", "score": 0.9990541934967041, "text": "Данияром Касымовым"}, {"start": 48, "end": 63, "label": "PER", "score": 0.9987229108810425, "text": "Жанной Омаровой"}]}
+{"id": "ru-10-0", "pred": [{"start": 26, "end": 31, "label": "PER", "score": 0.934144139289856, "text": "Ольге"}]}
+{"id": "ru-10-1", "pred": [{"start": 26, "end": 33, "label": "PER", "score": 0.7300043106079102, "text": "Нурлану"}]}
+{"id": "ru-10-2", "pred": [{"start": 26, "end": 33, "label": "PER", "score": 0.5461525917053223, "text": "Наталье"}]}
+{"id": "ru-10-3", "pred": [{"start": 26, "end": 32, "label": "PER", "score": 0.988760232925415, "text": "Сергею"}]}
+{"id": "ru-10-4", "pred": [{"start": 26, "end": 32, "label": "PER", "score": 0.8662994503974915, "text": "Мадине"}]}
+{"id": "ru-11-0", "pred": [{"start": 20, "end": 36, "label": "PER", "score": 0.9961174130439758, "text": "Айгерим Серикова"}, {"start": 44, "end": 58, "label": "ORG", "score": 0.6924838423728943, "text": "Степной Сервис"}]}
+{"id": "ru-11-1", "pred": [{"start": 20, "end": 34, "label": "PER", "score": 0.9930046796798706, "text": "Нурлан Ахметов"}, {"start": 38, "end": 40, "label": "ORG", "score": 0.5698961019515991, "text": "АО"}, {"start": 42, "end": 56, "label": "ORG", "score": 0.7576010227203369, "text": "Степной Сервис"}]}
+{"id": "ru-11-2", "pred": [{"start": 20, "end": 34, "label": "PER", "score": 0.9994813799858093, "text": "Елена Смирнова"}, {"start": 38, "end": 58, "label": "ORG", "score": 0.7519325613975525, "text": "АО «Сарыарка Энерго»"}]}
+{"id": "ru-11-3", "pred": [{"start": 20, "end": 36, "label": "PER", "score": 0.9996810555458069, "text": "Дмитрий Кузнецов"}, {"start": 40, "end": 58, "label": "ORG", "score": 0.7932487726211548, "text": "АО «Дала Логистик»"}]}
+{"id": "ru-11-4", "pred": [{"start": 20, "end": 33, "label": "PER", "score": 0.9982465505599976, "text": "Жанна Омарова"}, {"start": 37, "end": 39, "label": "ORG", "score": 0.5438018441200256, "text": "АО"}, {"start": 41, "end": 55, "label": "ORG", "score": 0.7337260246276855, "text": "Степной Сервис"}]}
+{"id": "ru-12-0", "pred": []}
+{"id": "ru-12-1", "pred": []}
+{"id": "ru-12-2", "pred": []}
+{"id": "ru-13-0", "pred": []}
+{"id": "ru-13-1", "pred": []}
+{"id": "ru-13-2", "pred": []}
+{"id": "mixed-00-0", "pred": [{"start": 0, "end": 14, "label": "PER", "score": 0.992932915687561, "text": "Жанар Бековаға"}]}
+{"id": "mixed-00-1", "pred": [{"start": 0, "end": 14, "label": "PER", "score": 0.992932915687561, "text": "Жанар Бековаға"}]}
+{"id": "mixed-00-2", "pred": [{"start": 0, "end": 15, "label": "PER", "score": 0.9808240532875061, "text": "Мұрат Сейітовқа"}]}
+{"id": "mixed-00-3", "pred": [{"start": 0, "end": 16, "label": "PER", "score": 0.9598455429077148, "text": "Нұрлан Ахметовқа"}]}
+{"id": "mixed-00-4", "pred": [{"start": 0, "end": 17, "label": "PER", "score": 0.9683520793914795, "text": "Гүлнар Сапароваға"}]}
+{"id": "mixed-01-0", "pred": [{"start": 18, "end": 37, "label": "PER", "score": 0.9878778457641602, "text": "Айгерім Серікованың"}]}
+{"id": "mixed-01-1", "pred": [{"start": 18, "end": 36, "label": "PER", "score": 0.9960196614265442, "text": "Асқар Жұмабековтың"}]}
+{"id": "mixed-01-2", "pred": [{"start": 18, "end": 34, "label": "PER", "score": 0.9965547323226929, "text": "Бекзат Омаровтың"}]}
+{"id": "mixed-01-3", "pred": [{"start": 18, "end": 36, "label": "PER", "score": 0.9969371557235718, "text": "Мадина Қасымованың"}]}
+{"id": "mixed-01-4", "pred": [{"start": 18, "end": 36, "label": "PER", "score": 0.9969371557235718, "text": "Мадина Қасымованың"}]}
+{"id": "mixed-02-0", "pred": [{"start": 5, "end": 14, "label": "LOC", "score": 0.7540426254272461, "text": "Шымкентте"}, {"start": 29, "end": 44, "label": "PER", "score": 0.9993475675582886, "text": "Ольгой Ивановой"}]}
+{"id": "mixed-02-1", "pred": [{"start": 5, "end": 13, "label": "LOC", "score": 0.6755294799804688, "text": "Астанада"}, {"start": 28, "end": 47, "label": "PER", "score": 0.9989515542984009, "text": "Дмитрием Кузнецовым"}]}
+{"id": "mixed-02-2", "pred": [{"start": 5, "end": 16, "label": "LOC", "score": 0.8323825597763062, "text": "Қарағандыда"}, {"start": 31, "end": 49, "label": "PER", "score": 0.9989101886749268, "text": "Натальей Морозовой"}]}
+{"id": "mixed-02-3", "pred": [{"start": 5, "end": 13, "label": "LOC", "score": 0.9586854577064514, "text": "Алматыда"}, {"start": 28, "end": 43, "label": "PER", "score": 0.9989111423492432, "text": "Иваном Петровым"}]}
+{"id": "mixed-02-4", "pred": [{"start": 5, "end": 15, "label": "LOC", "score": 0.6672700643539429, "text": "Павлодарда"}, {"start": 30, "end": 48, "label": "PER", "score": 0.9989169836044312, "text": "Натальей Морозовой"}]}
+{"id": "mixed-03-0", "pred": [{"start": 12, "end": 25, "label": "PER", "score": 0.9659779071807861, "text": "Ивану Петрову"}, {"start": 54, "end": 57, "label": "ORG", "score": 0.5673812627792358, "text": "ТОО"}, {"start": 59, "end": 73, "label": "ORG", "score": 0.7182106375694275, "text": "Дала Логистик»"}]}
+{"id": "mixed-03-1", "pred": [{"start": 12, "end": 28, "label": "PER", "score": 0.9878931641578674, "text": "Нурлану Ахметову"}, {"start": 62, "end": 78, "label": "ORG", "score": 0.6824949383735657, "text": "Сарыарка Энерго»"}]}
+{"id": "mixed-03-2", "pred": [{"start": 12, "end": 27, "label": "PER", "score": 0.9958841800689697, "text": "Елене Смирновой"}, {"start": 61, "end": 76, "label": "ORG", "score": 0.5792468190193176, "text": "Степной Сервис»"}]}
+{"id": "mixed-03-3", "pred": [{"start": 12, "end": 26, "label": "PER", "score": 0.9952235817909241, "text": "Ольге Ивановой"}, {"start": 55, "end": 76, "label": "ORG", "score": 0.740466296672821, "text": "ТОО «Сарыарка Энерго»"}]}
+{"id": "mixed-03-4", "pred": [{"start": 12, "end": 27, "label": "PER", "score": 0.9963081479072571, "text": "Елене Смирновой"}, {"start": 56, "end": 59, "label": "ORG", "score": 0.6074715256690979, "text": "ТОО"}, {"start": 61, "end": 75, "label": "ORG", "score": 0.7089651226997375, "text": "Дала Логистик»"}]}
+{"id": "mixed-04-0", "pred": [{"start": 23, "end": 36, "label": "PER", "score": 0.9997900724411011, "text": "Сергей Волков"}, {"start": 58, "end": 67, "label": "LOC", "score": 0.9995905756950378, "text": "Караганда"}]}
+{"id": "mixed-04-1", "pred": [{"start": 23, "end": 34, "label": "PER", "score": 0.9994465112686157, "text": "Иван Петров"}, {"start": 56, "end": 65, "label": "LOC", "score": 0.999543309211731, "text": "Караганда"}]}
+{"id": "mixed-04-2", "pred": [{"start": 23, "end": 37, "label": "PER", "score": 0.9993695020675659, "text": "Данияр Касымов"}, {"start": 59, "end": 68, "label": "LOC", "score": 0.9995970129966736, "text": "Караганда"}]}
+{"id": "mixed-04-3", "pred": [{"start": 23, "end": 37, "label": "PER", "score": 0.9993695020675659, "text": "Данияр Касымов"}, {"start": 59, "end": 68, "label": "LOC", "score": 0.9995970129966736, "text": "Караганда"}]}
+{"id": "mixed-04-4", "pred": [{"start": 23, "end": 38, "label": "PER", "score": 0.999026358127594, "text": "Мадина Касымова"}, {"start": 60, "end": 68, "label": "LOC", "score": 0.9993365406990051, "text": "Павлодар"}]}
+{"id": "mixed-05-0", "pred": [{"start": 11, "end": 26, "label": "PER", "score": 0.9968059062957764, "text": "Мадина Қасымова"}, {"start": 28, "end": 43, "label": "ORG", "score": 0.9238725900650024, "text": "Сарыарқа Энерго"}]}
+{"id": "mixed-05-1", "pred": [{"start": 11, "end": 26, "label": "PER", "score": 0.9981520175933838, "text": "Мадина Қасымова"}, {"start": 28, "end": 41, "label": "ORG", "score": 0.8470877408981323, "text": "Дала Логистик"}]}
+{"id": "mixed-05-2", "pred": [{"start": 11, "end": 24, "label": "PER", "score": 0.9984682202339172, "text": "Мұрат Сейітов"}, {"start": 26, "end": 35, "label": "ORG", "score": 0.8792418241500854, "text": "Алтын Дән"}]}
+{"id": "mixed-05-3", "pred": [{"start": 11, "end": 25, "label": "PER", "score": 0.9972759485244751, "text": "Нұрлан Ахметов"}, {"start": 27, "end": 40, "label": "ORG", "score": 0.8660671710968018, "text": "Көктем Сервис"}]}
+{"id": "mixed-05-4", "pred": [{"start": 11, "end": 25, "label": "PER", "score": 0.9977498054504395, "text": "Нұрлан Ахметов"}, {"start": 27, "end": 40, "label": "ORG", "score": 0.858876645565033, "text": "Дала Логистик"}]}
+{"id": "mixed-06-0", "pred": [{"start": 31, "end": 37, "label": "LOC", "score": 0.9987319111824036, "text": "Алматы"}]}
+{"id": "mixed-06-1", "pred": [{"start": 30, "end": 36, "label": "LOC", "score": 0.998005211353302, "text": "Алматы"}]}
+{"id": "mixed-06-2", "pred": [{"start": 29, "end": 35, "label": "LOC", "score": 0.9977479577064514, "text": "Астаны"}]}
+{"id": "mixed-06-3", "pred": [{"start": 32, "end": 38, "label": "LOC", "score": 0.9986573457717896, "text": "Алматы"}]}
+{"id": "mixed-06-4", "pred": [{"start": 30, "end": 36, "label": "LOC", "score": 0.9828014969825745, "text": "Астаны"}]}
+{"id": "mixed-07-0", "pred": [{"start": 22, "end": 35, "label": "PER", "score": 0.9964334964752197, "text": "Бекзат Омаров"}, {"start": 36, "end": 44, "label": "LOC", "score": 0.7076538801193237, "text": "Алматыда"}]}
+{"id": "mixed-07-1", "pred": [{"start": 22, "end": 37, "label": "PER", "score": 0.9930968284606934, "text": "Гүлнар Сапарова"}, {"start": 38, "end": 46, "label": "LOC", "score": 0.711678147315979, "text": "Ақтөбеде"}]}
+{"id": "mixed-07-2", "pred": [{"start": 22, "end": 37, "label": "PER", "score": 0.9975237250328064, "text": "Сәуле Нұрланова"}]}
+{"id": "mixed-07-3", "pred": [{"start": 22, "end": 37, "label": "PER", "score": 0.9913331270217896, "text": "Мадина Қасымова"}, {"start": 38, "end": 47, "label": "LOC", "score": 0.9364486932754517, "text": "Шымкентте"}]}
+{"id": "mixed-07-4", "pred": [{"start": 22, "end": 37, "label": "PER", "score": 0.995150089263916, "text": "Мадина Қасымова"}, {"start": 38, "end": 48, "label": "LOC", "score": 0.5385483503341675, "text": "Павлодарда"}]}
+{"id": "mixed-08-0", "pred": [{"start": 9, "end": 22, "label": "PER", "score": 0.9993414282798767, "text": "Жанна Омарова"}]}
+{"id": "mixed-08-1", "pred": [{"start": 9, "end": 23, "label": "PER", "score": 0.9986917972564697, "text": "Данияр Касымов"}]}
+{"id": "mixed-08-2", "pred": [{"start": 9, "end": 22, "label": "PER", "score": 0.9997179508209229, "text": "Ольга Иванова"}]}
+{"id": "mixed-08-3", "pred": [{"start": 9, "end": 21, "label": "PER", "score": 0.9995238184928894, "text": "Тимур Омаров"}]}
+{"id": "mixed-08-4", "pred": [{"start": 9, "end": 25, "label": "PER", "score": 0.999775230884552, "text": "Дмитрий Кузнецов"}]}
+{"id": "mixed-09-0", "pred": [{"start": 17, "end": 31, "label": "PER", "score": 0.9992268085479736, "text": "Ерлан Тоқтаров"}]}
+{"id": "mixed-09-1", "pred": [{"start": 17, "end": 31, "label": "PER", "score": 0.998389482498169, "text": "Нұрлан Ахметов"}]}
+{"id": "mixed-09-2", "pred": [{"start": 17, "end": 30, "label": "PER", "score": 0.9973316192626953, "text": "Бекзат Омаров"}]}
+{"id": "mixed-09-3", "pred": [{"start": 17, "end": 32, "label": "PER", "score": 0.9984840750694275, "text": "Мадина Қасымова"}]}
+{"id": "mixed-09-4", "pred": [{"start": 17, "end": 33, "label": "PER", "score": 0.9980361461639404, "text": "Айгерім Серікова"}]}
+{"id": "mixed-10-0", "pred": [{"start": 0, "end": 15, "label": "PER", "score": 0.9945768117904663, "text": "Дәурен Сұлтанов"}, {"start": 18, "end": 32, "label": "PER", "score": 0.9993996024131775, "text": "Данияр Касымов"}, {"start": 52, "end": 58, "label": "LOC", "score": 0.997485876083374, "text": "Астане"}]}
+{"id": "mixed-10-1", "pred": [{"start": 0, "end": 13, "label": "PER", "score": 0.9894223213195801, "text": "Әсем Төлеуова"}, {"start": 16, "end": 31, "label": "PER", "score": 0.9990770816802979, "text": "Мадина Касымова"}, {"start": 51, "end": 59, "label": "LOC", "score": 0.9986134767532349, "text": "Шымкенте"}]}
+{"id": "mixed-10-2", "pred": [{"start": 0, "end": 13, "label": "PER", "score": 0.9851522445678711, "text": "Мұрат Сейітов"}, {"start": 16, "end": 32, "label": "PER", "score": 0.9998351335525513, "text": "Наталья Морозова"}, {"start": 52, "end": 60, "label": "LOC", "score": 0.9979850053787231, "text": "Шымкенте"}]}
+{"id": "mixed-10-3", "pred": [{"start": 0, "end": 15, "label": "PER", "score": 0.9949345588684082, "text": "Асқар Жұмабеков"}, {"start": 18, "end": 32, "label": "PER", "score": 0.9992750883102417, "text": "Данияр Касымов"}, {"start": 52, "end": 58, "label": "LOC", "score": 0.9968520998954773, "text": "Алматы"}]}
+{"id": "mixed-10-4", "pred": [{"start": 0, "end": 13, "label": "PER", "score": 0.9852757453918457, "text": "Мұрат Сейітов"}, {"start": 16, "end": 32, "label": "PER", "score": 0.9998183846473694, "text": "Наталья Морозова"}, {"start": 52, "end": 58, "label": "LOC", "score": 0.993757963180542, "text": "Астане"}]}
+{"id": "mixed-11-0", "pred": [{"start": 29, "end": 44, "label": "PER", "score": 0.9717102646827698, "text": "Сәуле Нұрланова"}]}
+{"id": "mixed-11-1", "pred": [{"start": 29, "end": 42, "label": "PER", "score": 0.970240592956543, "text": "Мұрат Сейітов"}]}
+{"id": "mixed-11-2", "pred": [{"start": 29, "end": 44, "label": "PER", "score": 0.9595409035682678, "text": "Мадина Қасымова"}]}
+{"id": "mixed-11-3", "pred": [{"start": 29, "end": 42, "label": "PER", "score": 0.9094887971878052, "text": "Әсем Төлеуова"}]}
+{"id": "mixed-11-4", "pred": [{"start": 29, "end": 44, "label": "PER", "score": 0.9717102646827698, "text": "Сәуле Нұрланова"}]}
+{"id": "mixed-12-0", "pred": []}
+{"id": "mixed-12-1", "pred": []}
+{"id": "mixed-12-2", "pred": []}
+{"id": "mixed-13-0", "pred": []}
+{"id": "mixed-13-1", "pred": []}
+{"id": "mixed-13-2", "pred": []}
