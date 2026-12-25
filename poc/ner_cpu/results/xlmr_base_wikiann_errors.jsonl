@@ -1,0 +1,82 @@
+{"id": "kk-02-1", "kind": "missed", "gold": {"start": 0, "end": 10, "label": "PER", "text": "Айгерімнің"}, "preds": [{"start": 0, "end": 10, "label": "ORG", "score": 0.8608993887901306, "text": "Айгерімнің"}]}
+{"id": "kk-02-1", "kind": "false_positive", "pred": {"start": 0, "end": 10, "label": "ORG", "score": 0.8608993887901306, "text": "Айгерімнің"}}
+{"id": "kk-03-0", "kind": "missed", "gold": {"start": 1, "end": 16, "label": "ORG", "text": "Сарыарқа Энерго"}, "preds": []}
+{"id": "kk-03-1", "kind": "missed", "gold": {"start": 1, "end": 14, "label": "ORG", "text": "Дала Логистик"}, "preds": []}
+{"id": "kk-03-4", "kind": "missed", "gold": {"start": 1, "end": 14, "label": "ORG", "text": "Көктем Сервис"}, "preds": []}
+{"id": "kk-08-0", "kind": "missed", "gold": {"start": 0, "end": 7, "label": "PER", "text": "Мұратқа"}, "preds": []}
+{"id": "kk-08-1", "kind": "missed", "gold": {"start": 0, "end": 8, "label": "PER", "text": "Бекзатқа"}, "preds": []}
+{"id": "kk-08-1", "kind": "missed", "gold": {"start": 42, "end": 55, "label": "ORG", "text": "Дала Логистик"}, "preds": []}
+{"id": "kk-08-2", "kind": "missed", "gold": {"start": 0, "end": 7, "label": "PER", "text": "Ерланға"}, "preds": []}
+{"id": "kk-08-3", "kind": "missed", "gold": {"start": 0, "end": 7, "label": "PER", "text": "Ерланға"}, "preds": []}
+{"id": "kk-08-3", "kind": "missed", "gold": {"start": 41, "end": 54, "label": "ORG", "text": "Көктем Сервис"}, "preds": []}
+{"id": "kk-08-4", "kind": "missed", "gold": {"start": 0, "end": 9, "label": "PER", "text": "Айгерімге"}, "preds": []}
+{"id": "kk-08-4", "kind": "missed", "gold": {"start": 43, "end": 56, "label": "ORG", "text": "Көктем Сервис"}, "preds": []}
+{"id": "kk-11-2", "kind": "missed", "gold": {"start": 16, "end": 21, "label": "PER", "text": "Сәуле"}, "preds": []}
+{"id": "kk-11-2", "kind": "partial", "gold": {"start": 27, "end": 40, "label": "PER", "text": "Мұрат Сейітов"}, "preds": [{"start": 27, "end": 32, "label": "PER", "score": 0.8785755634307861, "text": "Мұрат"}]}
+{"id": "kk-13-0", "kind": "false_positive", "pred": {"start": 0, "end": 1, "label": "LOC", "score": 0.9165327548980713, "text": "И"}}
+{"id": "kk-13-0", "kind": "false_positive", "pred": {"start": 0, "end": 11, "label": "LOC", "score": 0.9970383644104004, "text": "Информатика"}}
+{"id": "kk-13-1", "kind": "false_positive", "pred": {"start": 0, "end": 1, "label": "LOC", "score": 0.9165327548980713, "text": "И"}}
+{"id": "kk-13-1", "kind": "false_positive", "pred": {"start": 0, "end": 11, "label": "LOC", "score": 0.9970383644104004, "text": "Информатика"}}
+{"id": "kk-13-2", "kind": "false_positive", "pred": {"start": 0, "end": 1, "label": "LOC", "score": 0.9165327548980713, "text": "И"}}
+{"id": "kk-13-2", "kind": "false_positive", "pred": {"start": 0, "end": 11, "label": "LOC", "score": 0.9970383644104004, "text": "Информатика"}}
+{"id": "ru-01-0", "kind": "missed", "gold": {"start": 46, "end": 61, "label": "ORG", "text": "Сарыарка Энерго"}, "preds": []}
+{"id": "ru-01-0", "kind": "false_positive", "pred": {"start": 41, "end": 44, "label": "ORG", "score": 0.5169592499732971, "text": "ТОО"}}
+{"id": "ru-01-1", "kind": "missed", "gold": {"start": 48, "end": 59, "label": "ORG", "text": "Алтын Зерно"}, "preds": []}
+{"id": "ru-01-2", "kind": "missed", "gold": {"start": 48, "end": 63, "label": "ORG", "text": "Сарыарка Энерго"}, "preds": []}
+{"id": "ru-01-3", "kind": "missed", "gold": {"start": 44, "end": 59, "label": "ORG", "text": "Сарыарка Энерго"}, "preds": []}
+{"id": "ru-01-4", "kind": "missed", "gold": {"start": 48, "end": 61, "label": "ORG", "text": "Дала Логистик"}, "preds": []}
+{"id": "ru-01-4", "kind": "missed", "gold": {"start": 65, "end": 71, "label": "LOC", "text": "Актобе"}, "preds": []}
+{"id": "ru-04-2", "kind": "missed", "gold": {"start": 27, "end": 33, "label": "LOC", "text": "Актобе"}, "preds": []}
+{"id": "ru-05-0", "kind": "missed", "gold": {"start": 24, "end": 40, "label": "PER", "text": "Наталья Морозова"}, "preds": []}
+{"id": "ru-05-0", "kind": "false_positive", "pred": {"start": 12, "end": 22, "label": "ORG", "score": 0.6703861355781555, "text": "казахский:"}}
+{"id": "ru-05-1", "kind": "missed", "gold": {"start": 24, "end": 37, "label": "PER", "text": "Сергей Волков"}, "preds": []}
+{"id": "ru-05-1", "kind": "false_positive", "pred": {"start": 12, "end": 22, "label": "ORG", "score": 0.6157001852989197, "text": "казахский:"}}
+{"id": "ru-05-2", "kind": "missed", "gold": {"start": 24, "end": 38, "label": "PER", "text": "Данияр Касымов"}, "preds": []}
+{"id": "ru-05-2", "kind": "false_positive", "pred": {"start": 12, "end": 22, "label": "ORG", "score": 0.6366146206855774, "text": "казахский:"}}
+{"id": "ru-05-3", "kind": "missed", "gold": {"start": 24, "end": 40, "label": "PER", "text": "Наталья Морозова"}, "preds": []}
+{"id": "ru-05-3", "kind": "false_positive", "pred": {"start": 12, "end": 22, "label": "ORG", "score": 0.6703861355781555, "text": "казахский:"}}
+{"id": "ru-05-4", "kind": "missed", "gold": {"start": 24, "end": 40, "label": "PER", "text": "Айгерим Серикова"}, "preds": []}
+{"id": "ru-05-4", "kind": "false_positive", "pred": {"start": 12, "end": 22, "label": "ORG", "score": 0.4986365735530853, "text": "казахский:"}}
+{"id": "ru-06-0", "kind": "missed", "gold": {"start": 44, "end": 59, "label": "ORG", "text": "Сарыарка Энерго"}, "preds": []}
+{"id": "ru-06-1", "kind": "missed", "gold": {"start": 46, "end": 61, "label": "ORG", "text": "Сарыарка Энерго"}, "preds": []}
+{"id": "ru-06-2", "kind": "missed", "gold": {"start": 45, "end": 56, "label": "ORG", "text": "Алтын Зерно"}, "preds": []}
+{"id": "ru-06-3", "kind": "missed", "gold": {"start": 44, "end": 55, "label": "ORG", "text": "Алтын Зерно"}, "preds": []}
+{"id": "ru-06-4", "kind": "missed", "gold": {"start": 43, "end": 57, "label": "ORG", "text": "Степной Сервис"}, "preds": []}
+{"id": "ru-11-0", "kind": "missed", "gold": {"start": 44, "end": 58, "label": "ORG", "text": "Степной Сервис"}, "preds": []}
+{"id": "ru-11-1", "kind": "missed", "gold": {"start": 42, "end": 56, "label": "ORG", "text": "Степной Сервис"}, "preds": []}
+{"id": "ru-11-2", "kind": "partial", "gold": {"start": 42, "end": 57, "label": "ORG", "text": "Сарыарка Энерго"}, "preds": [{"start": 51, "end": 58, "label": "ORG", "score": 0.5767643451690674, "text": "Энерго»"}]}
+{"id": "ru-11-3", "kind": "missed", "gold": {"start": 44, "end": 57, "label": "ORG", "text": "Дала Логистик"}, "preds": []}
+{"id": "ru-11-4", "kind": "missed", "gold": {"start": 41, "end": 55, "label": "ORG", "text": "Степной Сервис"}, "preds": []}
+{"id": "ru-13-0", "kind": "false_positive", "pred": {"start": 48, "end": 54, "label": "ORG", "score": 0.950250506401062, "text": "HTTPS."}}
+{"id": "ru-13-1", "kind": "false_positive", "pred": {"start": 48, "end": 54, "label": "ORG", "score": 0.950250506401062, "text": "HTTPS."}}
+{"id": "ru-13-2", "kind": "false_positive", "pred": {"start": 48, "end": 54, "label": "ORG", "score": 0.950250506401062, "text": "HTTPS."}}
+{"id": "mixed-01-3", "kind": "false_positive", "pred": {"start": 0, "end": 7, "label": "ORG", "score": 0.5133048892021179, "text": "Привет!"}}
+{"id": "mixed-01-4", "kind": "false_positive", "pred": {"start": 0, "end": 7, "label": "ORG", "score": 0.5133048892021179, "text": "Привет!"}}
+{"id": "mixed-03-0", "kind": "missed", "gold": {"start": 12, "end": 25, "label": "PER", "text": "Ивану Петрову"}, "preds": []}
+{"id": "mixed-03-0", "kind": "missed", "gold": {"start": 59, "end": 72, "label": "ORG", "text": "Дала Логистик"}, "preds": []}
+{"id": "mixed-03-1", "kind": "missed", "gold": {"start": 62, "end": 77, "label": "ORG", "text": "Сарыарка Энерго"}, "preds": []}
+{"id": "mixed-03-2", "kind": "missed", "gold": {"start": 12, "end": 27, "label": "PER", "text": "Елене Смирновой"}, "preds": []}
+{"id": "mixed-03-2", "kind": "missed", "gold": {"start": 61, "end": 75, "label": "ORG", "text": "Степной Сервис"}, "preds": []}
+{"id": "mixed-03-3", "kind": "partial", "gold": {"start": 12, "end": 26, "label": "PER", "text": "Ольге Ивановой"}, "preds": [{"start": 12, "end": 17, "label": "PER", "score": 0.6587386727333069, "text": "Ольге"}]}
+{"id": "mixed-03-3", "kind": "missed", "gold": {"start": 60, "end": 75, "label": "ORG", "text": "Сарыарка Энерго"}, "preds": []}
+{"id": "mixed-03-4", "kind": "missed", "gold": {"start": 12, "end": 27, "label": "PER", "text": "Елене Смирновой"}, "preds": []}
+{"id": "mixed-03-4", "kind": "missed", "gold": {"start": 61, "end": 74, "label": "ORG", "text": "Дала Логистик"}, "preds": []}
+{"id": "mixed-05-0", "kind": "missed", "gold": {"start": 28, "end": 43, "label": "ORG", "text": "Сарыарқа Энерго"}, "preds": []}
+{"id": "mixed-05-1", "kind": "missed", "gold": {"start": 28, "end": 41, "label": "ORG", "text": "Дала Логистик"}, "preds": []}
+{"id": "mixed-05-2", "kind": "missed", "gold": {"start": 26, "end": 35, "label": "ORG", "text": "Алтын Дән"}, "preds": []}
+{"id": "mixed-05-3", "kind": "missed", "gold": {"start": 27, "end": 40, "label": "ORG", "text": "Көктем Сервис"}, "preds": []}
+{"id": "mixed-05-4", "kind": "missed", "gold": {"start": 27, "end": 40, "label": "ORG", "text": "Дала Логистик"}, "preds": []}
+{"id": "mixed-06-0", "kind": "missed", "gold": {"start": 0, "end": 8, "label": "PER", "text": "Дәуренге"}, "preds": []}
+{"id": "mixed-06-1", "kind": "missed", "gold": {"start": 0, "end": 7, "label": "PER", "text": "Жанарға"}, "preds": []}
+{"id": "mixed-06-2", "kind": "missed", "gold": {"start": 0, "end": 6, "label": "PER", "text": "Әсемге"}, "preds": []}
+{"id": "mixed-06-3", "kind": "missed", "gold": {"start": 0, "end": 9, "label": "PER", "text": "Айгерімге"}, "preds": []}
+{"id": "mixed-06-4", "kind": "missed", "gold": {"start": 0, "end": 7, "label": "PER", "text": "Жанарға"}, "preds": []}
+{"id": "mixed-07-0", "kind": "missed", "gold": {"start": 22, "end": 35, "label": "PER", "text": "Бекзат Омаров"}, "preds": []}
+{"id": "mixed-11-1", "kind": "partial", "gold": {"start": 29, "end": 42, "label": "PER", "text": "Мұрат Сейітов"}, "preds": [{"start": 29, "end": 34, "label": "PER", "score": 0.7666870355606079, "text": "Мұрат"}, {"start": 35, "end": 43, "label": "ORG", "score": 0.854787290096283, "text": "Сейітов,"}]}
+{"id": "mixed-11-1", "kind": "false_positive", "pred": {"start": 35, "end": 43, "label": "ORG", "score": 0.854787290096283, "text": "Сейітов,"}}
+{"id": "mixed-12-0", "kind": "false_positive", "pred": {"start": 16, "end": 26, "label": "LOC", "score": 0.983928918838501, "text": "английский"}}
+{"id": "mixed-12-1", "kind": "false_positive", "pred": {"start": 16, "end": 26, "label": "LOC", "score": 0.983928918838501, "text": "английский"}}
+{"id": "mixed-12-2", "kind": "false_positive", "pred": {"start": 16, "end": 26, "label": "LOC", "score": 0.983928918838501, "text": "английский"}}
+{"id": "mixed-13-0", "kind": "false_positive", "pred": {"start": 44, "end": 52, "label": "LOC", "score": 0.9877632260322571, "text": "қазақша."}}
+{"id": "mixed-13-1", "kind": "false_positive", "pred": {"start": 44, "end": 52, "label": "LOC", "score": 0.9877632260322571, "text": "қазақша."}}
+{"id": "mixed-13-2", "kind": "false_positive", "pred": {"start": 44, "end": 52, "label": "LOC", "score": 0.9877632260322571, "text": "қазақша."}}

@@ -1,0 +1,22 @@
+{"id": "kk-02-0", "kind": "missed", "gold": {"start": 0, "end": 9, "label": "PER", "text": "Гүлнардың"}, "preds": []}
+{"id": "kk-02-1", "kind": "missed", "gold": {"start": 0, "end": 10, "label": "PER", "text": "Айгерімнің"}, "preds": []}
+{"id": "kk-02-4", "kind": "missed", "gold": {"start": 0, "end": 9, "label": "PER", "text": "Дәуреннің"}, "preds": []}
+{"id": "kk-08-0", "kind": "missed", "gold": {"start": 0, "end": 7, "label": "PER", "text": "Мұратқа"}, "preds": []}
+{"id": "kk-08-1", "kind": "missed", "gold": {"start": 0, "end": 8, "label": "PER", "text": "Бекзатқа"}, "preds": []}
+{"id": "kk-08-3", "kind": "missed", "gold": {"start": 0, "end": 7, "label": "PER", "text": "Ерланға"}, "preds": []}
+{"id": "kk-08-4", "kind": "missed", "gold": {"start": 0, "end": 9, "label": "PER", "text": "Айгерімге"}, "preds": []}
+{"id": "kk-12-0", "kind": "false_positive", "pred": {"start": 0, "end": 6, "label": "PER", "score": 0.6889446377754211, "text": "Есепті"}}
+{"id": "kk-12-1", "kind": "false_positive", "pred": {"start": 0, "end": 6, "label": "PER", "score": 0.6889446377754211, "text": "Есепті"}}
+{"id": "kk-12-2", "kind": "false_positive", "pred": {"start": 0, "end": 6, "label": "PER", "score": 0.6889446377754211, "text": "Есепті"}}
+{"id": "ru-04-2", "kind": "missed", "gold": {"start": 27, "end": 33, "label": "LOC", "text": "Актобе"}, "preds": [{"start": 27, "end": 33, "label": "ORG", "score": 0.7920534014701843, "text": "Актобе"}]}
+{"id": "ru-04-2", "kind": "false_positive", "pred": {"start": 27, "end": 33, "label": "ORG", "score": 0.7920534014701843, "text": "Актобе"}}
+{"id": "ru-06-2", "kind": "missed", "gold": {"start": 45, "end": 56, "label": "ORG", "text": "Алтын Зерно"}, "preds": []}
+{"id": "ru-06-4", "kind": "partial", "gold": {"start": 43, "end": 57, "label": "ORG", "text": "Степной Сервис"}, "preds": [{"start": 51, "end": 57, "label": "ORG", "score": 0.3952484726905823, "text": "Сервис"}]}
+{"id": "ru-12-0", "kind": "false_positive", "pred": {"start": 43, "end": 50, "label": "LOC", "score": 0.37266793847084045, "text": "квартал"}}
+{"id": "ru-12-1", "kind": "false_positive", "pred": {"start": 43, "end": 50, "label": "LOC", "score": 0.37266793847084045, "text": "квартал"}}
+{"id": "ru-12-2", "kind": "false_positive", "pred": {"start": 43, "end": 50, "label": "LOC", "score": 0.37266793847084045, "text": "квартал"}}
+{"id": "mixed-06-0", "kind": "missed", "gold": {"start": 0, "end": 8, "label": "PER", "text": "Дәуренге"}, "preds": []}
+{"id": "mixed-06-1", "kind": "missed", "gold": {"start": 0, "end": 7, "label": "PER", "text": "Жанарға"}, "preds": []}
+{"id": "mixed-06-2", "kind": "missed", "gold": {"start": 0, "end": 6, "label": "PER", "text": "Әсемге"}, "preds": []}
+{"id": "mixed-06-3", "kind": "missed", "gold": {"start": 0, "end": 9, "label": "PER", "text": "Айгерімге"}, "preds": []}
+{"id": "mixed-06-4", "kind": "missed", "gold": {"start": 0, "end": 7, "label": "PER", "text": "Жанарға"}, "preds": []}

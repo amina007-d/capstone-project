@@ -1,0 +1,194 @@
+{
+ "model": "Babelscape/wikineural-multilingual-ner",
+ "revision": "bed6ee7a45d2827b6c90a4fd7983f0241ae0a5c1",
+ "key": "wikineural_mbert_int8",
+ "quantized": true,
+ "parameters": 92245248,
+ "load_seconds": 1.71,
+ "rss_mb_after_run": 891,
+ "latency_short_ms": {
+  "p50": 25.1,
+  "p95": 30.1
+ },
+ "latency_2000_chars_ms": {
+  "p50": 381.3,
+  "p95": 449.5,
+  "per_lang_p95": {
+   "kk": 449.5,
+   "ru": 419.9,
+   "mixed": 499.8
+  },
+  "mean_chars": 2000
+ },
+ "metrics": {
+  "kk/PER": {
+   "gold": 65,
+   "strict": 58,
+   "lenient": 58,
+   "pred": 61,
+   "pred_ok": 58,
+   "recall_strict": 0.8923076923076924,
+   "recall_lenient": 0.8923076923076924,
+   "precision": 0.9508196721311475
+  },
+  "kk/ALL": {
+   "gold": 90,
+   "strict": 83,
+   "lenient": 83,
+   "pred": 87,
+   "pred_ok": 83,
+   "recall_strict": 0.9222222222222223,
+   "recall_lenient": 0.9222222222222223,
+   "precision": 0.9540229885057471
+  },
+  "ALL/PER": {
+   "gold": 195,
+   "strict": 183,
+   "lenient": 183,
+   "pred": 187,
+   "pred_ok": 183,
+   "recall_strict": 0.9384615384615385,
+   "recall_lenient": 0.9384615384615385,
+   "precision": 0.9786096256684492
+  },
+  "ALL/ALL": {
+   "gold": 285,
+   "strict": 266,
+   "lenient": 268,
+   "pred": 278,
+   "pred_ok": 268,
+   "recall_strict": 0.9333333333333333,
+   "recall_lenient": 0.9403508771929825,
+   "precision": 0.9640287769784173
+  },
+  "kk/LOC": {
+   "gold": 15,
+   "strict": 15,
+   "lenient": 15,
+   "pred": 16,
+   "pred_ok": 15,
+   "recall_strict": 1.0,
+   "recall_lenient": 1.0,
+   "precision": 0.9375
+  },
+  "ALL/LOC": {
+   "gold": 55,
+   "strict": 53,
+   "lenient": 53,
+   "pred": 54,
+   "pred_ok": 53,
+   "recall_strict": 0.9636363636363636,
+   "recall_lenient": 0.9636363636363636,
+   "precision": 0.9814814814814815
+  },
+  "kk/ORG": {
+   "gold": 10,
+   "strict": 10,
+   "lenient": 10,
+   "pred": 10,
+   "pred_ok": 10,
+   "recall_strict": 1.0,
+   "recall_lenient": 1.0,
+   "precision": 1.0
+  },
+  "ALL/ORG": {
+   "gold": 35,
+   "strict": 30,
+   "lenient": 32,
+   "pred": 37,
+   "pred_ok": 32,
+   "recall_strict": 0.8571428571428571,
+   "recall_lenient": 0.9142857142857143,
+   "precision": 0.8648648648648649
+  },
+  "ru/PER": {
+   "gold": 65,
+   "strict": 65,
+   "lenient": 65,
+   "pred": 65,
+   "pred_ok": 65,
+   "recall_strict": 1.0,
+   "recall_lenient": 1.0,
+   "precision": 1.0
+  },
+  "ru/ALL": {
+   "gold": 95,
+   "strict": 90,
+   "lenient": 91,
+   "pred": 95,
+   "pred_ok": 91,
+   "recall_strict": 0.9473684210526315,
+   "recall_lenient": 0.9578947368421052,
+   "precision": 0.9578947368421052
+  },
+  "ru/ORG": {
+   "gold": 15,
+   "strict": 11,
+   "lenient": 12,
+   "pred": 16,
+   "pred_ok": 12,
+   "recall_strict": 0.7333333333333333,
+   "recall_lenient": 0.8,
+   "precision": 0.75
+  },
+  "ru/LOC": {
+   "gold": 15,
+   "strict": 14,
+   "lenient": 14,
+   "pred": 14,
+   "pred_ok": 14,
+   "recall_strict": 0.9333333333333333,
+   "recall_lenient": 0.9333333333333333,
+   "precision": 1.0
+  },
+  "mixed/PER": {
+   "gold": 65,
+   "strict": 60,
+   "lenient": 60,
+   "pred": 61,
+   "pred_ok": 60,
+   "recall_strict": 0.9230769230769231,
+   "recall_lenient": 0.9230769230769231,
+   "precision": 0.9836065573770492
+  },
+  "mixed/ALL": {
+   "gold": 100,
+   "strict": 93,
+   "lenient": 94,
+   "pred": 96,
+   "pred_ok": 94,
+   "recall_strict": 0.93,
+   "recall_lenient": 0.94,
+   "precision": 0.9791666666666666
+  },
+  "mixed/LOC": {
+   "gold": 25,
+   "strict": 24,
+   "lenient": 24,
+   "pred": 24,
+   "pred_ok": 24,
+   "recall_strict": 0.96,
+   "recall_lenient": 0.96,
+   "precision": 1.0
+  },
+  "mixed/ORG": {
+   "gold": 10,
+   "strict": 9,
+   "lenient": 10,
+   "pred": 11,
+   "pred_ok": 10,
+   "recall_strict": 0.9,
+   "recall_lenient": 1.0,
+   "precision": 0.9090909090909091
+  }
+ },
+ "environment": {
+  "python": "3.13.18",
+  "torch": "2.16.0+cu132",
+  "transformers": "5.27.1",
+  "threads": 2,
+  "cpu": "x86_64",
+  "logical_cpus": 2,
+  "os": "Linux-6.18.44-fc-v3140-x86_64-with-glibc2.39"
+ }
+}

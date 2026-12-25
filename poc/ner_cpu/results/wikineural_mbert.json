@@ -1,0 +1,193 @@
+{
+ "model": "Babelscape/wikineural-multilingual-ner",
+ "revision": "bed6ee7a45d2827b6c90a4fd7983f0241ae0a5c1",
+ "key": "wikineural_mbert",
+ "parameters": 177269769,
+ "load_seconds": 5.02,
+ "rss_mb_after_run": 846,
+ "latency_short_ms": {
+  "p50": 62.4,
+  "p95": 79.4
+ },
+ "latency_2000_chars_ms": {
+  "p50": 1018.6,
+  "p95": 1479.2,
+  "per_lang_p95": {
+   "kk": 1208.2,
+   "ru": 1493.0,
+   "mixed": 1332.3
+  },
+  "mean_chars": 2000
+ },
+ "metrics": {
+  "kk/PER": {
+   "gold": 65,
+   "strict": 58,
+   "lenient": 58,
+   "pred": 62,
+   "pred_ok": 59,
+   "recall_strict": 0.8923076923076924,
+   "recall_lenient": 0.8923076923076924,
+   "precision": 0.9516129032258065
+  },
+  "kk/ALL": {
+   "gold": 90,
+   "strict": 83,
+   "lenient": 83,
+   "pred": 87,
+   "pred_ok": 84,
+   "recall_strict": 0.9222222222222223,
+   "recall_lenient": 0.9222222222222223,
+   "precision": 0.9655172413793104
+  },
+  "ALL/PER": {
+   "gold": 195,
+   "strict": 183,
+   "lenient": 183,
+   "pred": 187,
+   "pred_ok": 184,
+   "recall_strict": 0.9384615384615385,
+   "recall_lenient": 0.9384615384615385,
+   "precision": 0.983957219251337
+  },
+  "ALL/ALL": {
+   "gold": 285,
+   "strict": 270,
+   "lenient": 271,
+   "pred": 279,
+   "pred_ok": 272,
+   "recall_strict": 0.9473684210526315,
+   "recall_lenient": 0.9508771929824561,
+   "precision": 0.974910394265233
+  },
+  "kk/LOC": {
+   "gold": 15,
+   "strict": 15,
+   "lenient": 15,
+   "pred": 15,
+   "pred_ok": 15,
+   "recall_strict": 1.0,
+   "recall_lenient": 1.0,
+   "precision": 1.0
+  },
+  "ALL/LOC": {
+   "gold": 55,
+   "strict": 54,
+   "lenient": 54,
+   "pred": 57,
+   "pred_ok": 54,
+   "recall_strict": 0.9818181818181818,
+   "recall_lenient": 0.9818181818181818,
+   "precision": 0.9473684210526315
+  },
+  "kk/ORG": {
+   "gold": 10,
+   "strict": 10,
+   "lenient": 10,
+   "pred": 10,
+   "pred_ok": 10,
+   "recall_strict": 1.0,
+   "recall_lenient": 1.0,
+   "precision": 1.0
+  },
+  "ALL/ORG": {
+   "gold": 35,
+   "strict": 33,
+   "lenient": 34,
+   "pred": 35,
+   "pred_ok": 34,
+   "recall_strict": 0.9428571428571428,
+   "recall_lenient": 0.9714285714285714,
+   "precision": 0.9714285714285714
+  },
+  "ru/PER": {
+   "gold": 65,
+   "strict": 65,
+   "lenient": 65,
+   "pred": 65,
+   "pred_ok": 65,
+   "recall_strict": 1.0,
+   "recall_lenient": 1.0,
+   "precision": 1.0
+  },
+  "ru/ALL": {
+   "gold": 95,
+   "strict": 92,
+   "lenient": 93,
+   "pred": 97,
+   "pred_ok": 93,
+   "recall_strict": 0.968421052631579,
+   "recall_lenient": 0.9789473684210527,
+   "precision": 0.9587628865979382
+  },
+  "ru/ORG": {
+   "gold": 15,
+   "strict": 13,
+   "lenient": 14,
+   "pred": 15,
+   "pred_ok": 14,
+   "recall_strict": 0.8666666666666667,
+   "recall_lenient": 0.9333333333333333,
+   "precision": 0.9333333333333333
+  },
+  "ru/LOC": {
+   "gold": 15,
+   "strict": 14,
+   "lenient": 14,
+   "pred": 17,
+   "pred_ok": 14,
+   "recall_strict": 0.9333333333333333,
+   "recall_lenient": 0.9333333333333333,
+   "precision": 0.8235294117647058
+  },
+  "mixed/PER": {
+   "gold": 65,
+   "strict": 60,
+   "lenient": 60,
+   "pred": 60,
+   "pred_ok": 60,
+   "recall_strict": 0.9230769230769231,
+   "recall_lenient": 0.9230769230769231,
+   "precision": 1.0
+  },
+  "mixed/ALL": {
+   "gold": 100,
+   "strict": 95,
+   "lenient": 95,
+   "pred": 95,
+   "pred_ok": 95,
+   "recall_strict": 0.95,
+   "recall_lenient": 0.95,
+   "precision": 1.0
+  },
+  "mixed/LOC": {
+   "gold": 25,
+   "strict": 25,
+   "lenient": 25,
+   "pred": 25,
+   "pred_ok": 25,
+   "recall_strict": 1.0,
+   "recall_lenient": 1.0,
+   "precision": 1.0
+  },
+  "mixed/ORG": {
+   "gold": 10,
+   "strict": 10,
+   "lenient": 10,
+   "pred": 10,
+   "pred_ok": 10,
+   "recall_strict": 1.0,
+   "recall_lenient": 1.0,
+   "precision": 1.0
+  }
+ },
+ "environment": {
+  "python": "3.13.18",
+  "torch": "2.16.0+cu132",
+  "transformers": "5.27.1",
+  "threads": 2,
+  "cpu": "x86_64",
+  "logical_cpus": 2,
+  "os": "Linux-6.18.44-fc-v3140-x86_64-with-glibc2.39"
+ }
+}
