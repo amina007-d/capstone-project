@@ -6,7 +6,7 @@ Course work for the graduation project «Development of a System for Detecting a
 
 **Prior work** (before this course): https://github.com/amina007-d/pii-anonymization-gateway, tag `pre-defense-1`.
 
-**Task board (course):** [ADD: link to the course YouTrack project]. Diploma board (prior work): https://pii-gateway.youtrack.cloud/projects/DIP
+**Task board (course):** https://pii-gateway.youtrack.cloud/projects/CP. Diploma board (prior work): https://pii-gateway.youtrack.cloud/projects/DIP
 
 ## Contents
 
