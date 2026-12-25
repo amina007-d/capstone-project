@@ -1,0 +1,26 @@
+digraph G {
+  graph [rankdir=LR, fontname="Arial", fontsize=11, nodesep=0.45, ranksep=0.6, pad=0.2, newrank=true, labelloc=t];
+  node  [shape=box, style="rounded,filled", fontname="Arial", fontsize=10, margin="0.15,0.08", penwidth=1.2];
+  edge  [fontname="Arial", fontsize=9, color="#555555", fontcolor="#333333", arrowsize=0.7];
+  subgraph cluster_org { label=<<B>Organization network (original values allowed)</B>>; style="dashed,rounded"; color="#08427B"; fontsize=10; fontcolor="#08427B"; margin=14;
+  subgraph cluster_pc { label=<<B>Employee computer: Chrome</B>>; style="dashed,rounded"; color="#1168BD"; fontsize=10; fontcolor="#1168BD"; margin=14;
+  panel [fillcolor="#438DD5", color="#438DD5", fontcolor="white", style="rounded,filled", label=<<B>Extension panel</B><BR/><FONT POINT-SIZE="8">[Chrome side panel, JavaScript]</FONT><BR/><FONT POINT-SIZE="8">Compose box, detection review,<BR/>masked preview, restored answer</FONT>>];
+  sw [fillcolor="#438DD5", color="#438DD5", fontcolor="white", style="rounded,filled", label=<<B>Service worker</B><BR/><FONT POINT-SIZE="8">[Chrome MV3, JavaScript]</FONT><BR/><FONT POINT-SIZE="8">Gateway client; fail-closed;<BR/>keeps session_id in memory</FONT>>];
+  cs [fillcolor="#438DD5", color="#438DD5", fontcolor="white", style="rounded,filled", label=<<B>ChatGPT adapter</B><BR/><FONT POINT-SIZE="8">[Content script, JavaScript]</FONT><BR/><FONT POINT-SIZE="8">Puts masked text into ChatGPT,<BR/>reads the answer; selectors in config</FONT>>];
+  }
+  subgraph cluster_srv { label=<<B>Organization server: Docker Compose</B>>; style="dashed,rounded"; color="#1168BD"; fontsize=10; fontcolor="#1168BD"; margin=14;
+  api [fillcolor="#438DD5", color="#438DD5", fontcolor="white", style="rounded,filled", label=<<B>Gateway API</B><BR/><FONT POINT-SIZE="8">[Python 3.12, FastAPI, uvicorn]</FONT><BR/><FONT POINT-SIZE="8">/anonymize, /restore, /health;<BR/>detection and pseudonymization</FONT>>];
+  model [fillcolor="#438DD5", color="#438DD5", fontcolor="white", style="rounded,filled", shape=cylinder, label=<<B>NER model files</B><BR/><FONT POINT-SIZE="8">[WikiNEuRal mBERT, int8 at load]</FONT><BR/><FONT POINT-SIZE="8">Read-only volume in the image</FONT>>];
+  map [fillcolor="#438DD5", color="#438DD5", fontcolor="white", style="rounded,filled", shape=cylinder, label=<<B>Mapping store</B><BR/><FONT POINT-SIZE="8">[In memory now; Redis + AES-GCM (B-13)]</FONT><BR/><FONT POINT-SIZE="8">placeholder → original value,<BR/>deleted after 15 min</FONT>>];
+  }
+  }
+  emp [fillcolor="#08427B", color="#08427B", fontcolor="white", style="rounded,filled", label=<<B>Employee</B><BR/><FONT POINT-SIZE="8">[Person]</FONT>>];
+  gpt [fillcolor="#8C8C8C", color="#8C8C8C", fontcolor="white", style="rounded,filled", label=<<B>ChatGPT web app</B><BR/><FONT POINT-SIZE="8">[chatgpt.com]</FONT><BR/><FONT POINT-SIZE="8">Page scripts can read its own input box and DOM</FONT>>];
+  emp -> panel [label="types prompt,\nreviews"];
+  panel -> sw [label="chrome.runtime\nmessages"];
+  sw -> api [label="HTTPS JSON:\noriginal text, session_id", color="#08427B"];
+  api -> map [label="put / get\n(TTL 900 s)"];
+  api -> model [label="loads once"];
+  sw -> cs [label="masked text only"];
+  cs -> gpt [label="DOM: masked text, send;\nreads answer", color="#1168BD"];
+}

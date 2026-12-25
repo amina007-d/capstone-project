@@ -6,7 +6,7 @@ Course work for the graduation project «Development of a System for Detecting a
 
 **Prior work** (before this course): https://github.com/amina007-d/pii-anonymization-gateway, tag `pre-defense-1`.
 
-**Task board (course):** https://pii-gateway.youtrack.cloud/projects/CP. Diploma board (prior work): https://pii-gateway.youtrack.cloud/projects/DIP
+**Task board (course):** [ADD: link to the course YouTrack project]. **Repository:** https://github.com/amina007-d/capstone-project. Diploma board (prior work): https://pii-gateway.youtrack.cloud/projects/DIP
 
 ## Contents
 
@@ -16,6 +16,9 @@ Course work for the graduation project «Development of a System for Detecting a
 | `src/gateway/` | Thin end-to-end implementation: `/anonymize` and `/restore` |
 | `scripts/demo_e2e.py` | Demo of the core workflow against the running service |
 | `tests/` | Automated tests (pytest) |
+| `docs/architecture/` | C4 views, core-scenario sequence and deployment (sources + PNG/SVG; `python docs/architecture/build_views.py`) |
+| `docs/adr/` | Architecture Decision Records ADR-001…003 |
+| `docs/backlog.csv` | Product backlog with owners, hours and weeks |
 | `docs/implementation-status.md` | What works, what is open, what remains for the Midterm |
 | `docs/ai-log.md` | Key prompts used with AI tools |
 

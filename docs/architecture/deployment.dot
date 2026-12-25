@@ -1,0 +1,18 @@
+digraph G {
+  graph [rankdir=LR, fontname="Arial", fontsize=11, nodesep=0.45, ranksep=0.6, pad=0.2, newrank=true, labelloc=t];
+  node  [shape=box, style="rounded,filled", fontname="Arial", fontsize=10, margin="0.15,0.08", penwidth=1.2];
+  edge  [fontname="Arial", fontsize=9, color="#555555", fontcolor="#333333", arrowsize=0.7];
+  subgraph cluster_lan { label=<<B>Organization network</B>>; style="dashed,rounded"; color="#08427B"; fontsize=10; fontcolor="#08427B"; margin=14;
+  subgraph cluster_hostb { label=<<B>Server or team laptop: Docker Compose</B>>; style="dashed,rounded"; color="#1168BD"; fontsize=10; fontcolor="#1168BD"; margin=14;
+  gw [fillcolor="#438DD5", color="#438DD5", fontcolor="white", style="rounded,filled", label=<<B>gateway</B><BR/><FONT POINT-SIZE="8">[Docker container, 1 uvicorn worker]</FONT><BR/><FONT POINT-SIZE="8">HF_HUB_OFFLINE=1; model baked into image;<BR/>no outbound internet needed</FONT>>];
+  rd [fillcolor="#FFFFFF", color="#1F3A5F", fontcolor="#1F3A5F", style="rounded,filled,dashed", label=<<B>redis</B><BR/><FONT POINT-SIZE="8">[Docker container (B-13)]</FONT><BR/><FONT POINT-SIZE="8">No disk persistence;<BR/>values AES-GCM, key from env</FONT>>];
+  }
+  subgraph cluster_pcb { label=<<B>Employee PC</B>>; style="dashed,rounded"; color="#1168BD"; fontsize=10; fontcolor="#1168BD"; margin=14;
+  chrome [fillcolor="#438DD5", color="#438DD5", fontcolor="white", style="rounded,filled", label=<<B>Chrome + extension</B><BR/><FONT POINT-SIZE="8">[MV3]</FONT><BR/><FONT POINT-SIZE="8">Host permissions: chatgpt.com<BR/>and the gateway URL only</FONT>>];
+  }
+  }
+  gpt [fillcolor="#8C8C8C", color="#8C8C8C", fontcolor="white", style="rounded,filled", label=<<B>chatgpt.com</B><BR/><FONT POINT-SIZE="8">[Internet]</FONT>>];
+  chrome -> gw [label="HTTPS inside the network\n(localhost in the course)"];
+  gw -> rd [label="internal Docker network", style=dashed];
+  chrome -> gpt [label="masked text only", color="#1168BD"];
+}

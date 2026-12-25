@@ -1,0 +1,30 @@
+sequenceDiagram
+    autonumber
+    actor U as Employee
+    participant P as Extension panel
+    participant W as Service worker
+    participant G as Gateway API
+    participant S as Mapping store
+    participant A as ChatGPT adapter
+    participant C as chatgpt.com
+    U->>P: types prompt with personal data
+    P->>W: anonymize(text)
+    W->>G: POST /anonymize {text}
+    alt detection fails or gateway unreachable
+        G-->>W: 503 / no answer
+        W-->>P: blocked, nothing is sent (fail-closed)
+    else ok
+        G->>S: put(mapping), TTL 900 s
+        G-->>W: session_id, masked text, entities (no values)
+        W-->>P: show detections and masked preview
+        U->>P: unmark / mark missed, then Send
+        P->>W: send(masked text)
+        W->>A: insert masked text
+        A->>C: fill input, press send
+        C-->>A: answer with placeholders (streamed)
+        A->>W: answer text when stream ends
+        W->>G: POST /restore {session_id, text}
+        G->>S: get(session_id)
+        G-->>W: restored text, unknown placeholders
+        W-->>P: restored answer shown in the panel only
+    end
