@@ -1,8 +1,4 @@
-# AI use log
-
-Tool: Claude (Anthropic), claude.ai. Prompts are shortened and translated from Russian where needed.
-
-## Assignment 2: PoC (21 December 2026)
+# Use of Generative AI
 
 ## Disclosure
 
