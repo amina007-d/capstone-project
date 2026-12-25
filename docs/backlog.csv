@@ -1,0 +1,28 @@
+ID,Summary,Requirements,Priority,Acceptance criteria,Estimate (h),Depends on,Owner,State,Week
+B-01,Assignment 1 report,–,Must,Submitted,20,–,"A 10, N 10",Done,1–2
+B-02,"SRS, backlog, risk register, evaluation protocol",–,Must,This document submitted,16,B-01,"A 8, N 8",Done,3
+B-03,"PoC: NER on Kazakh/Russian, CPU","FR-1.2, NFR-1",Must,Criteria P1–P3 tested; results in repo,12,–,Dossan Amina,Done,3
+B-04,"Thin service: /anonymize, /restore","FR-1.1, 1.4, 2, 3.1, 3.3, 4.1, 7.1, NFR-2, 4",Must,38 tests pass; demo runs,14,B-03,Dossan Amina,Done,3–4
+B-05,"C4 views, ADRs, standards mapping",all,Must,Views agree with SRS; 3 ADRs; standards mapping,14,B-02,"A 7, N 7",In progress,4
+B-06,Project plan and Week 5 sprint plan,–,Must,"Milestones, dependencies, hours",6,B-02,"A 3, N 3",In progress,4
+B-07,"Extension: compose panel on chatgpt.com, masked preview, put masked text into ChatGPT (ADR-003)","FR-5.1, 5.4",Must,AT-12 step 1 on saved ChatGPT page; no original value in page DOM or requests,18,B-04,Abzhamal Nazerke,Backlog,5
+B-08,"Extension: review panel (highlight, unmark, mark missed)","FR-5.2, 5.3, BR-2",Must,AT-12 passes; /anonymize accepts include/exclude,16,B-07,Abzhamal Nazerke,Backlog,6
+B-09a,Extension: restored answer in the panel (finished answer),FR-4.1,Must,AT-09 on saved page; answer shown only in panel,6,B-07,Dossan Amina,Backlog,5
+B-09b,"Extension: restore streamed answers, placeholders split between fragments",FR-4.2,Must,AT-10 passes,8,B-09a,Abzhamal Nazerke,Backlog,7–8
+B-10,Fail-closed in extension (week 5); file warning (week 6),"NFR-4, FR-5.8",Must / Could,"AT-13, AT-16 pass",5,B-07,Dossan Amina,Backlog,5–6
+B-11,Docker Compose for the service,NFR-3,Must,AT-18 passes on a clean machine,5,B-04,Dossan Amina,Backlog,5
+B-12,CI on pull requests with coverage,NFR-7,Must,AT-20 passes,4,B-04,Dossan Amina,Backlog,5
+B-13,Redis store with AES-GCM and expiry,NFR-2,Should,AT-15 passes with Redis,10,B-04,Dossan Amina,Backlog,7–8
+B-14,One placeholder for case forms of full names,FR-3.2,Must,AT-07 passes,12,B-04,Dossan Amina,Backlog,6
+B-15,Restoration of changed and inflected placeholders,FR-4.3,Should,AT-11 measured,16,B-14,Dossan Amina,Backlog,9–10
+B-16,"Evaluation corpus v2 (disjoint names, dev/test split, invalid IDs)","FR-1, FR-2",Must,"Overlap check = 0; 1,000 texts, 400 invalid values",14,–,Abzhamal Nazerke,Backlog,7–8
+B-17,Pipeline evaluation and Presidio baselines A and B,"FR-1, M1–M4",Must,"AT-01, AT-02 run; report with 95% CI",14,"B-16, B-04",Abzhamal Nazerke,Backlog,7–8
+B-18,Independent test set by ≥ 10 volunteers (100 texts),FR-1,Should,"Double annotation, kappa ≥ 0.80",12,–,Abzhamal Nazerke,Backlog,9–10
+B-19,"Restoration experiment with an AI API (100 prompts, 30 streamed)","FR-4.1, 4.2",Must,"AT-09, AT-10 results recorded",8,B-04,Dossan Amina,Backlog,7–8
+B-20,Latency and load test on target hardware,NFR-1,Must,AT-17 recorded,6,B-11,Dossan Amina,Backlog,7–8
+B-21,"Security tests: logs, expiry, session isolation","NFR-2, FR-3.3",Must,"AT-08, AT-14, AT-15 pass (in-memory, then Redis)",6,B-13,Dossan Amina,Backlog,7–8
+B-22,Usability check with 5 users (SUS),NFR-5,Could,AT-19 recorded,8,"B-08, B-09",Abzhamal Nazerke,Backlog,9–10
+B-23,"Assignment 3: integration, release tag, code review",–,Must,Tagged release; reviewed PRs,12,"B-07, B-08, B-09a, B-10, B-11, B-12, B-14","A 6, N 6",Backlog,6
+B-24,Assignment 4: evaluation and efficiency report,–,Must,Report with all M1–M9 results,14,"B-17, B-19, B-20, B-21","A 7, N 7",Backlog,8
+B-25,"Endterm package: documentation, reproducibility",–,Must,Fresh clone runs by README,16,B-24,"A 3, N 13",Backlog,9–10
+B-26,Week 5 sprint review and midterm demo preparation,–,Must,Demo script; progress against plan,4,"B-07, B-09a","A 2, N 2",Backlog,5

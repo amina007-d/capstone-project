@@ -1,0 +1,16 @@
+digraph G {
+  graph [rankdir=LR, fontname="Arial", fontsize=11, nodesep=0.45, ranksep=0.6, pad=0.2, newrank=true, labelloc=t];
+  node  [shape=box, style="rounded,filled", fontname="Arial", fontsize=10, margin="0.15,0.08", penwidth=1.2];
+  edge  [fontname="Arial", fontsize=9, color="#555555", fontcolor="#333333", arrowsize=0.7];
+  emp [fillcolor="#08427B", color="#08427B", fontcolor="white", style="rounded,filled", shape=box, label=<<B>Employee</B><BR/><FONT POINT-SIZE="8">[Person]</FONT><BR/><FONT POINT-SIZE="8">Writes prompts that may<BR/>contain personal data</FONT>>];
+  adm [fillcolor="#08427B", color="#08427B", fontcolor="white", style="rounded,filled", label=<<B>IT administrator</B><BR/><FONT POINT-SIZE="8">[Person]</FONT><BR/><FONT POINT-SIZE="8">Deploys the gateway,<BR/>installs the extension</FONT>>];
+  subgraph cluster_org { label=<<B>Organization (trust boundary: original values stay inside)</B>>; style="dashed,rounded"; color="#1168BD"; fontsize=10; fontcolor="#1168BD"; margin=14;
+  pii [fillcolor="#1168BD", color="#1168BD", fontcolor="white", style="rounded,filled", label=<<B>PII Anonymization Gateway</B><BR/><FONT POINT-SIZE="8">[Software system]</FONT><BR/><FONT POINT-SIZE="8">Finds personal data, replaces it with<BR/>placeholders, restores the answer</FONT>>];
+  }
+  gpt [fillcolor="#8C8C8C", color="#8C8C8C", fontcolor="white", style="rounded,filled", label=<<B>ChatGPT</B><BR/><FONT POINT-SIZE="8">[External web service]</FONT><BR/><FONT POINT-SIZE="8">Receives only the masked prompt</FONT>>];
+  hf [fillcolor="#8C8C8C", color="#8C8C8C", fontcolor="white", style="rounded,filled", label=<<B>Hugging Face Hub</B><BR/><FONT POINT-SIZE="8">[External, build time only]</FONT><BR/><FONT POINT-SIZE="8">Source of the pinned NER model</FONT>>];
+  emp -> pii [label="writes prompt, reviews detections,\nreads restored answer"];
+  adm -> pii [label="deploys, configures"];
+  pii -> gpt [label="masked prompt; reads answer\nwith placeholders", color="#1168BD"];
+  hf -> pii [label="model files at image build\n(pinned revision)", style=dashed];
+}

@@ -1,0 +1,29 @@
+digraph G {
+  graph [rankdir=TB, fontname="Arial", fontsize=11, nodesep=0.45, ranksep=0.6, pad=0.2, newrank=true, labelloc=t];
+  node  [shape=box, style="rounded,filled", fontname="Arial", fontsize=10, margin="0.15,0.08", penwidth=1.2];
+  edge  [fontname="Arial", fontsize=9, color="#555555", fontcolor="#333333", arrowsize=0.7];
+  subgraph cluster_api { label=<<B>Container: Gateway API</B>>; style="dashed,rounded"; color="#438DD5"; fontsize=10; fontcolor="#438DD5"; margin=14;
+  routes [fillcolor="#85BBF0", color="#85BBF0", fontcolor="#000000", style="rounded,filled", label=<<B>API routes</B><BR/><FONT POINT-SIZE="8">[api.py]</FONT><BR/><FONT POINT-SIZE="8">Validation (≤ 20,000 chars),<BR/>503 fail-closed, 404 expired</FONT>>];
+  det [fillcolor="#85BBF0", color="#85BBF0", fontcolor="#000000", style="rounded,filled", label=<<B>Detector</B><BR/><FONT POINT-SIZE="8">[pseudonymizer.detect]</FONT><BR/><FONT POINT-SIZE="8">Runs recognizers, resolves overlaps:<BR/>rules win; same-type merge;<BR/>NER ≥ 0.9 beats gazetteer</FONT>>];
+  rules [fillcolor="#85BBF0", color="#85BBF0", fontcolor="#000000", style="rounded,filled", label=<<B>Rule recognizers</B><BR/><FONT POINT-SIZE="8">[recognizers.py]</FONT><BR/><FONT POINT-SIZE="8">IIN/BIN check digit and date, Luhn,<BR/>IBAN mod 97, phone, e-mail</FONT>>];
+  gaz [fillcolor="#85BBF0", color="#85BBF0", fontcolor="#000000", style="rounded,filled", label=<<B>Name gazetteer</B><BR/><FONT POINT-SIZE="8">[gazetteer.py]</FONT><BR/><FONT POINT-SIZE="8">Kazakh first names + case endings,<BR/>surname after a first name</FONT>>];
+  ner [fillcolor="#85BBF0", color="#85BBF0", fontcolor="#000000", style="rounded,filled", label=<<B>NER adapter</B><BR/><FONT POINT-SIZE="8">[ner.py]</FONT><BR/><FONT POINT-SIZE="8">WikiNEuRal int8, pinned revision;<BR/>PII_NER=off for tests</FONT>>];
+  pseu [fillcolor="#85BBF0", color="#85BBF0", fontcolor="#000000", style="rounded,filled", label=<<B>Pseudonymizer / Restorer</B><BR/><FONT POINT-SIZE="8">[pseudonymizer.py]</FONT><BR/><FONT POINT-SIZE="8">Typed placeholders &lt;TYPE_n&gt;, one per entity;<BR/>restore and report unknown</FONT>>];
+  store [fillcolor="#85BBF0", color="#85BBF0", fontcolor="#000000", style="rounded,filled", label=<<B>MappingStore interface</B><BR/><FONT POINT-SIZE="8">[store.py]</FONT><BR/><FONT POINT-SIZE="8">put(mapping) → session_id; get(session_id)<BR/>InMemoryStore now, RedisStore later</FONT>>];
+  log [fillcolor="#85BBF0", color="#85BBF0", fontcolor="#000000", style="rounded,filled", label=<<B>Audit log</B><BR/><FONT POINT-SIZE="8">[logging]</FONT><BR/><FONT POINT-SIZE="8">Counts and types only,<BR/>never text or values</FONT>>];
+  }
+  sw [fillcolor="#438DD5", color="#438DD5", fontcolor="white", style="rounded,filled", label=<<B>Service worker</B><BR/><FONT POINT-SIZE="8">[Extension]</FONT>>];
+  model [fillcolor="#438DD5", color="#438DD5", fontcolor="white", style="rounded,filled", shape=cylinder, label=<<B>NER model files</B>>];
+  redis [fillcolor="#FFFFFF", color="#1F3A5F", fontcolor="#1F3A5F", style="rounded,filled,dashed", shape=cylinder, label=<<B>Redis</B><BR/><FONT POINT-SIZE="8">[planned, B-13]</FONT>>];
+  sw -> routes [label="POST /anonymize, /restore"];
+  routes -> det [label="text"];
+  det -> rules [label=""];
+  det -> gaz [label=""];
+  det -> ner [label=""];
+  ner -> model [label=""];
+  routes -> pseu [label="text + spans;\nmasked text + mapping"];
+  routes -> store [label="mapping"];
+  routes -> log [label="counts, types"];
+  store -> redis [label="", style=dashed];
+  {rank=same; rules; gaz; ner;}
+}
