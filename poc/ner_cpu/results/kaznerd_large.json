@@ -1,0 +1,193 @@
+{
+ "model": "yeshpanovrustem/xlm-roberta-large-kaznerd",
+ "revision": "11a9cc854f82546f5f03850178b015e344f08dc1",
+ "key": "kaznerd_large",
+ "parameters": 558893107,
+ "load_seconds": 17.02,
+ "rss_mb_after_run": 2100,
+ "latency_short_ms": {
+  "p50": 200.1,
+  "p95": 253.8
+ },
+ "latency_2000_chars_ms": {
+  "p50": 2883.8,
+  "p95": 3613.9,
+  "per_lang_p95": {
+   "kk": 3613.9,
+   "ru": 2952.1,
+   "mixed": 3977.8
+  },
+  "mean_chars": 2000
+ },
+ "metrics": {
+  "kk/PER": {
+   "gold": 65,
+   "strict": 64,
+   "lenient": 64,
+   "pred": 64,
+   "pred_ok": 64,
+   "recall_strict": 0.9846153846153847,
+   "recall_lenient": 0.9846153846153847,
+   "precision": 1.0
+  },
+  "kk/ALL": {
+   "gold": 90,
+   "strict": 79,
+   "lenient": 84,
+   "pred": 84,
+   "pred_ok": 84,
+   "recall_strict": 0.8777777777777778,
+   "recall_lenient": 0.9333333333333333,
+   "precision": 1.0
+  },
+  "ALL/PER": {
+   "gold": 195,
+   "strict": 189,
+   "lenient": 194,
+   "pred": 199,
+   "pred_ok": 199,
+   "recall_strict": 0.9692307692307692,
+   "recall_lenient": 0.9948717948717949,
+   "precision": 1.0
+  },
+  "ALL/ALL": {
+   "gold": 285,
+   "strict": 244,
+   "lenient": 279,
+   "pred": 289,
+   "pred_ok": 284,
+   "recall_strict": 0.856140350877193,
+   "recall_lenient": 0.9789473684210527,
+   "precision": 0.9826989619377162
+  },
+  "kk/LOC": {
+   "gold": 15,
+   "strict": 15,
+   "lenient": 15,
+   "pred": 15,
+   "pred_ok": 15,
+   "recall_strict": 1.0,
+   "recall_lenient": 1.0,
+   "precision": 1.0
+  },
+  "ALL/LOC": {
+   "gold": 55,
+   "strict": 55,
+   "lenient": 55,
+   "pred": 60,
+   "pred_ok": 55,
+   "recall_strict": 1.0,
+   "recall_lenient": 1.0,
+   "precision": 0.9166666666666666
+  },
+  "kk/ORG": {
+   "gold": 10,
+   "strict": 0,
+   "lenient": 5,
+   "pred": 5,
+   "pred_ok": 5,
+   "recall_strict": 0.0,
+   "recall_lenient": 0.5,
+   "precision": 1.0
+  },
+  "ALL/ORG": {
+   "gold": 35,
+   "strict": 0,
+   "lenient": 30,
+   "pred": 30,
+   "pred_ok": 30,
+   "recall_strict": 0.0,
+   "recall_lenient": 0.8571428571428571,
+   "precision": 1.0
+  },
+  "ru/PER": {
+   "gold": 65,
+   "strict": 60,
+   "lenient": 65,
+   "pred": 69,
+   "pred_ok": 69,
+   "recall_strict": 0.9230769230769231,
+   "recall_lenient": 1.0,
+   "precision": 1.0
+  },
+  "ru/ALL": {
+   "gold": 95,
+   "strict": 75,
+   "lenient": 95,
+   "pred": 104,
+   "pred_ok": 99,
+   "recall_strict": 0.7894736842105263,
+   "recall_lenient": 1.0,
+   "precision": 0.9519230769230769
+  },
+  "ru/ORG": {
+   "gold": 15,
+   "strict": 0,
+   "lenient": 15,
+   "pred": 15,
+   "pred_ok": 15,
+   "recall_strict": 0.0,
+   "recall_lenient": 1.0,
+   "precision": 1.0
+  },
+  "ru/LOC": {
+   "gold": 15,
+   "strict": 15,
+   "lenient": 15,
+   "pred": 20,
+   "pred_ok": 15,
+   "recall_strict": 1.0,
+   "recall_lenient": 1.0,
+   "precision": 0.75
+  },
+  "mixed/PER": {
+   "gold": 65,
+   "strict": 65,
+   "lenient": 65,
+   "pred": 66,
+   "pred_ok": 66,
+   "recall_strict": 1.0,
+   "recall_lenient": 1.0,
+   "precision": 1.0
+  },
+  "mixed/ALL": {
+   "gold": 100,
+   "strict": 90,
+   "lenient": 100,
+   "pred": 101,
+   "pred_ok": 101,
+   "recall_strict": 0.9,
+   "recall_lenient": 1.0,
+   "precision": 1.0
+  },
+  "mixed/LOC": {
+   "gold": 25,
+   "strict": 25,
+   "lenient": 25,
+   "pred": 25,
+   "pred_ok": 25,
+   "recall_strict": 1.0,
+   "recall_lenient": 1.0,
+   "precision": 1.0
+  },
+  "mixed/ORG": {
+   "gold": 10,
+   "strict": 0,
+   "lenient": 10,
+   "pred": 10,
+   "pred_ok": 10,
+   "recall_strict": 0.0,
+   "recall_lenient": 1.0,
+   "precision": 1.0
+  }
+ },
+ "environment": {
+  "python": "3.13.18",
+  "torch": "2.16.0+cu132",
+  "transformers": "5.27.1",
+  "threads": 2,
+  "cpu": "x86_64",
+  "logical_cpus": 2,
+  "os": "Linux-6.18.44-fc-v3140-x86_64-with-glibc2.39"
+ }
+}

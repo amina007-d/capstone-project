@@ -1,0 +1,29 @@
+{"id": "kk-02-0", "kind": "missed", "gold": {"start": 0, "end": 9, "label": "PER", "text": "Гүлнардың"}, "preds": [{"start": 0, "end": 9, "label": "LOC", "score": 0.29800668358802795, "text": "Гүлнардың"}]}
+{"id": "kk-02-0", "kind": "false_positive", "pred": {"start": 0, "end": 9, "label": "LOC", "score": 0.29800668358802795, "text": "Гүлнардың"}}
+{"id": "kk-02-4", "kind": "missed", "gold": {"start": 0, "end": 9, "label": "PER", "text": "Дәуреннің"}, "preds": []}
+{"id": "kk-08-0", "kind": "missed", "gold": {"start": 0, "end": 7, "label": "PER", "text": "Мұратқа"}, "preds": []}
+{"id": "kk-08-1", "kind": "missed", "gold": {"start": 0, "end": 8, "label": "PER", "text": "Бекзатқа"}, "preds": []}
+{"id": "kk-08-2", "kind": "missed", "gold": {"start": 0, "end": 7, "label": "PER", "text": "Ерланға"}, "preds": []}
+{"id": "kk-08-3", "kind": "missed", "gold": {"start": 0, "end": 7, "label": "PER", "text": "Ерланға"}, "preds": []}
+{"id": "kk-08-4", "kind": "missed", "gold": {"start": 0, "end": 9, "label": "PER", "text": "Айгерімге"}, "preds": []}
+{"id": "kk-12-0", "kind": "false_positive", "pred": {"start": 0, "end": 6, "label": "PER", "score": 0.8008270263671875, "text": "Есепті"}}
+{"id": "kk-12-1", "kind": "false_positive", "pred": {"start": 0, "end": 6, "label": "PER", "score": 0.8008270263671875, "text": "Есепті"}}
+{"id": "kk-12-2", "kind": "false_positive", "pred": {"start": 0, "end": 6, "label": "PER", "score": 0.8008270263671875, "text": "Есепті"}}
+{"id": "ru-01-1", "kind": "partial", "gold": {"start": 48, "end": 59, "label": "ORG", "text": "Алтын Зерно"}, "preds": [{"start": 54, "end": 59, "label": "ORG", "score": 0.6528124213218689, "text": "Зерно"}]}
+{"id": "ru-04-2", "kind": "missed", "gold": {"start": 27, "end": 33, "label": "LOC", "text": "Актобе"}, "preds": [{"start": 27, "end": 33, "label": "ORG", "score": 0.5571520924568176, "text": "Актобе"}]}
+{"id": "ru-04-2", "kind": "false_positive", "pred": {"start": 27, "end": 33, "label": "ORG", "score": 0.5571520924568176, "text": "Актобе"}}
+{"id": "ru-06-0", "kind": "missed", "gold": {"start": 44, "end": 59, "label": "ORG", "text": "Сарыарка Энерго"}, "preds": []}
+{"id": "ru-06-2", "kind": "missed", "gold": {"start": 45, "end": 56, "label": "ORG", "text": "Алтын Зерно"}, "preds": []}
+{"id": "ru-06-3", "kind": "missed", "gold": {"start": 44, "end": 55, "label": "ORG", "text": "Алтын Зерно"}, "preds": []}
+{"id": "ru-11-0", "kind": "false_positive", "pred": {"start": 40, "end": 42, "label": "ORG", "score": 0.5586118102073669, "text": "АО"}}
+{"id": "ru-11-1", "kind": "false_positive", "pred": {"start": 38, "end": 40, "label": "ORG", "score": 0.6134507656097412, "text": "АО"}}
+{"id": "ru-11-4", "kind": "false_positive", "pred": {"start": 37, "end": 39, "label": "ORG", "score": 0.6107813715934753, "text": "АО"}}
+{"id": "mixed-02-0", "kind": "missed", "gold": {"start": 5, "end": 14, "label": "LOC", "text": "Шымкентте"}, "preds": [{"start": 5, "end": 14, "label": "PER", "score": 0.4315984547138214, "text": "Шымкентте"}]}
+{"id": "mixed-02-0", "kind": "false_positive", "pred": {"start": 5, "end": 14, "label": "PER", "score": 0.4315984547138214, "text": "Шымкентте"}}
+{"id": "mixed-03-0", "kind": "false_positive", "pred": {"start": 54, "end": 57, "label": "ORG", "score": 0.5199635028839111, "text": "ТОО"}}
+{"id": "mixed-03-4", "kind": "partial", "gold": {"start": 61, "end": 74, "label": "ORG", "text": "Дала Логистик"}, "preds": [{"start": 66, "end": 74, "label": "ORG", "score": 0.6169450283050537, "text": "Логистик"}]}
+{"id": "mixed-06-0", "kind": "missed", "gold": {"start": 0, "end": 8, "label": "PER", "text": "Дәуренге"}, "preds": []}
+{"id": "mixed-06-1", "kind": "missed", "gold": {"start": 0, "end": 7, "label": "PER", "text": "Жанарға"}, "preds": []}
+{"id": "mixed-06-2", "kind": "missed", "gold": {"start": 0, "end": 6, "label": "PER", "text": "Әсемге"}, "preds": []}
+{"id": "mixed-06-3", "kind": "missed", "gold": {"start": 0, "end": 9, "label": "PER", "text": "Айгерімге"}, "preds": []}
+{"id": "mixed-06-4", "kind": "missed", "gold": {"start": 0, "end": 7, "label": "PER", "text": "Жанарға"}, "preds": []}
