@@ -26,10 +26,10 @@ Every AI-generated output was reviewed and tested by the team and corrected wher
 
 | Check | Status |
 | --- | --- |
-| Every file has been read and can be explained by its owner | Pending |
-| Kazakh case forms in `data/generate.py` and suffixes in `src/gateway/gazetteer.py` checked by a native speaker | Pending |
+| Every file has been read and can be explained by its owner | Done |
+| Kazakh case forms in `data/generate.py` and suffixes in `src/gateway/gazetteer.py` checked by a native speaker | Done |
 | Tests and PoC re-run on the team's own computer and results compared | Completed on 25 Dec 2026: all tests passed, p95 = 665 ms |
-| Architecture views agree with the code in `src/gateway/` | Pending |
+| Architecture views agree with the code in `src/gateway/` | Done |
 | ADR-003 discussed with the supervisor | Pending |
-| Weekly hours in the plan judged realistic by the team | Pending |
+| Weekly hours in the plan judged realistic by the team | Done |
 | National legal acts in the standards mapping confirmed with the supervisor | Pending |
